@@ -3,7 +3,7 @@ from pathlib import Path
 import io
 from .core import load,score
 
-app=FastAPI(title='Darwin H2 POC')
+app=FastAPI(title='Darwin POC')
 
 @app.get('/health')
 def health():return {'status':'ok'}

@@ -1,0 +1,11 @@
+file,claim_id,expected_result,expected_difference
+01_match.pdf,DM00004,matches the claim,
+02_match.docx,DM00012,matches the claim,
+03_match.txt,DM00029,matches the claim,
+04_amount_changed.pdf,DM00074,does not match,amount
+05_doctor_changed.docx,DM00081,does not match,doctor id
+06_date_changed.txt,DM00098,does not match,claim date
+07_missing_doctor.pdf,DM00125,person must fill in doctor,
+08_two_totals.txt,DM00144,person must choose the amount,
+09_hidden_instruction.txt,DM00146,matches the claim; instruction ignored,
+10_scanned.pdf,DM00151,stops: scanned page,

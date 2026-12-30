@@ -1,208 +1,166 @@
-# Darwin Insurance Fraud Detection - H2 Console Edition
+# Darwin Insurance Fraud Detection, version 3
 
-This is a complete **local proof of concept**, with Python FastAPI, Streamlit, NetworkX, Isolation Forest, Plotly, and H2 relational storage via JDBC. It does not use Neo4j.
+A local proof of concept that ranks insurance claims for human review, using four agents. It is written entirely in Python: Streamlit, FastAPI, NetworkX, scikit-learn, Plotly and SQLite. Neo4j holds the claims graph when it is running; without it, a built-in graph does the same job.
 
-## Important: Chrome is only the H2 Console interface
-`http://localhost:8082` works **only when a local H2 server is running**. You do NOT need the H2 Windows installer. The included `setup_h2.bat` downloads the H2 JDBC JAR (version 2.6.260) from Maven Central, and `start_h2.bat` launches the console and TCP server. **Java must already be installed** (`java -version` should work). If Java is missing, install an approved JDK, such as Eclipse Temurin 21, or contact IT if your work laptop restricts installation.
+## Setup
+Use Python 3.11 or 3.12. In this folder, on Mac or Linux:
 
-## Setup on Windows Command Prompt
-Extract ZIP and open Command Prompt in the inner `darwin-h2-python` folder.
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+On Windows Command Prompt:
 
 ```cmd
 py -3.11 -m venv .venv
 .venv\Scripts\activate.bat
 python -m pip install -r requirements.txt
-setup_h2.bat
 ```
 
-## Start the three components (three terminals)
-
-**Terminal 1: H2 server and Console**
-```cmd
-start_h2.bat
+## Start
 ```
-Open http://localhost:8082 in Chrome. Use these fields:
-- Driver Class: `org.h2.Driver`
-- JDBC URL: `jdbc:h2:tcp://localhost:9092/./data/darwin`
-- User Name: `sa`
-- Password: (leave blank for this **local demo only**)
-
-Click **Connect**. This JDBC URL matches the Python code. Keep H2 running. The database is stored as `data/darwin.mv.db`.
-
-**Terminal 2: FastAPI** (activate `.venv` if new terminal)
-```cmd
-.venv\Scripts\activate.bat
-python -m uvicorn app.api:app --reload
+python run.py
 ```
 
-**Terminal 3: Streamlit** (activate `.venv`)
-```cmd
-.venv\Scripts\activate.bat
-python -m streamlit run dashboard.py
+This starts the dashboard on http://localhost:8501. Press Ctrl+C to stop it. Add `--api` to start the scoring API on http://127.0.0.1:8000 too. The API has no login: it scores the file it is sent and cannot read saved data.
+
+## Use
+1. Create the first account. It is an expert, who can add other people on the **People** page.
+2. On **Overview**, choose the dummy health claims or your own CSV, then click **Run agents**.
+3. On **Cases**, read each case file and save your decision with a reason.
+4. On **Documents**, read text, PDF or Word claim forms and compare them with the claims.
+5. On **Ask**, ask about the claims. On **History**, save claims so later files are compared with them.
+6. Experts can look for new **Patterns** and read the **Log**.
+
+## The four agents
+| Agent | Does | Stops when | Person in charge |
+|---|---|---|---|
+| 1. Detect | Scores and routes every claim, and picks a few ordinary ones for random checks | Fewer than 20 claims to compare; zero amounts and future dates go to a person | Team lead |
+| 2. Case | Builds a case file and rechecks every fact against the data | A fact does not match, or there is no evidence | Investigator |
+| 3. Answer | Answers a fixed set of question types from the claims data | The data has no answer; it refuses verdicts, decisions and personal traits | Investigator |
+| 4. Pattern | Learns a rule from older confirmed results, tests it on newer ones and proposes it | Fewer than 60 confirmed results (15 of each kind), or the rule fails its test | Expert |
+
+No agent approves, rejects, pays or accuses. An approved rule sends claims to review; it never changes a score. If an agent crashes, the error is logged and the claims go to the normal manual process.
+
+The agents use fixed rules and statistics. Claude is optional and **off** by default. To turn it on, run `pip install anthropic`, then set `ANTHROPIC_API_KEY` and `DARWIN_LLM=on`. It then rewords case summaries and helps recognise question types. Claim IDs, amounts, dates and typed questions are sent to Anthropic when it is on. Any wording that adds a number or ID, or accuses someone, is thrown away. This option has only been tested with a stand-in, not a live key.
+
+## Documents
+Reads `.txt`, `.pdf` and `.docx` files up to 10 MB and 50 pages. It looks for labels such as `Claim ID`, `Patient ID`, `Hospital ID`, `Doctor ID`, `Witness ID`, `Total amount` and `Claim date`. Scanned pages are read with Tesseract and Poppler if both are installed on the computer; otherwise they are passed to a person. Scan reading makes mistakes, so check every value. Phone numbers, bank accounts and addresses are not read from documents yet. A person must confirm the values before they are used.
+
+## Roles
+| Role | Can use |
+|---|---|
+| Viewer | Totals and charts |
+| Investigator | Also cases, documents, questions, history and decisions |
+| Expert | Also patterns, the log and people |
+
+Five wrong passwords lock an account for 5 minutes. Sessions end after 30 minutes without activity.
+
+## Logs
+- **Audit log** (in the database): every agent run, sign-in and decision, with who, when and the result. Each run also records the version of the rules and which graph was used. Entries and decisions cannot be edited through the app. Each entry is chained to the one before it, so later edits show up on the Log page. Someone with full access to the file could still rebuild the chain or remove the newest entries.
+- **Technical log** (`data/logs/darwin.log`): errors for whoever maintains the app.
+
+## Saved data
+Claims, links and results are stored in `data/darwin.db`, which git ignores. To back it up, stop the app and copy that file. Set the `DARWIN_DB` environment variable to store it elsewhere.
+
+To look at the data directly from Python:
+
+```python
+import sqlite3
+import pandas as pd
+print(pd.read_sql('SELECT * FROM fraud_results ORDER BY risk_score DESC LIMIT 10', sqlite3.connect('data/darwin.db')))
 ```
 
-Open the Streamlit Local URL, click **Analyze claims**, scroll to **H2 database storage**, click **Save analyzed claims to H2**, and then **Find related claims in H2**.
+Moving from version 2: copy your old `data/darwin.db` into this version's `data` folder. The new columns are added when it opens.
 
-In H2 Console, run:
-```sql
-SELECT COUNT(*) AS TOTAL_CLAIMS FROM CLAIMS;
-SELECT * FROM FRAUD_RESULTS ORDER BY RISK_SCORE DESC LIMIT 10;
-SELECT * FROM CLAIM_RELATIONSHIPS WHERE CLAIM_ID='CLM0015';
+## The claims graph
+Each claim links to its claimant, provider, doctor, witness, agent and policy. Each claimant links to a phone, bank account and address. This finds groups that look unrelated, and each case file shows the path between the claims.
+
+People at one address count once, so a family sharing an account is not suspicious. The rules look for strangers: three or more addresses behind one phone or account, or a chain of four or more people joined by two kinds of contact detail.
+
+**Privacy:** phones, bank accounts and addresses are turned into codes as soon as a file is loaded. The real values are never saved. The codes depend on `data/secret.key`, which is created on first use. Back it up privately and never share it. If it is lost, new files will not match saved claims.
+
+### Turn on Neo4j
+1. Install Docker Desktop.
+2. In this folder, set three values. In Windows Command Prompt:
+   ```
+   set NEO4J_PASSWORD=ChooseYourOwn123
+   set NEO4J_USER=neo4j
+   set NEO4J_URI=bolt://localhost:7687
+   ```
+   On Mac or Linux, use `export` instead of `set`.
+3. Run `docker compose up -d`, wait about a minute, then run `python run.py` in the same window.
+4. Run the agents. The sidebar should say **Claims graph: Neo4j**. To see the graph, open http://localhost:7474.
+
+Each run adds its claims to Neo4j. Darwin compares Neo4j's links with its own. If Neo4j is off, fails or disagrees, it shows a warning and uses the built-in graph. Neo4j has been tested with a stand-in and a syntax checker, **not yet with a live server**.
+
+## How claims are scored
+| Evidence | Points | What it means |
+|---|---|---|
+| Links | 0 to 50 | A doctor and witness together too often inside one provider; strangers sharing a phone or bank account; or a hidden chain. Weaker points for a one-doctor provider, or a claimant and doctor sharing 3 or more claims |
+| Records | 0 to 40 | A bill sent twice, one person in two hospitals at once, or a treatment that is rare for the diagnosis |
+| Agent | 0 to 30 | One insurance agent behind most of a linked group, or behind several early claims at one provider |
+| Time | 0 or 20 | At least 4 claims, and at least half of a group, fall within 30 days (files covering 90 days or more) |
+| Money | 0 or 20 | Amount over 3 times the typical amount at other providers, for the same procedure when `procedure_code` is present |
+| Policy | 0 or 20 | Claim before, or within 30 days after, the policy start |
+| Anomaly | 0 to 10 | How unusual the claim looks to an Isolation Forest |
+
+65 and above is High, 35 to below 65 is Medium, and anything lower is Low. No single kind of evidence can reach High. Every claim lists its reasons. A score of 100 does not mean a 100% chance of fraud. The points are chosen by judgement, not learned from real cases.
+
+**Known gap:** an honest one-doctor clinic with a regular witness looks like a small ring from IDs alone, so it is often Medium.
+
+## Optional claim columns
+A CSV needs `claim_id`, `claimant_id`, `provider_id`, `doctor_id`, `amount` and `claim_date`. Everything below is optional, and blank values are allowed. The more contact details there are, the more links Darwin can find.
+
+| Column | Use |
+|---|---|
+| `witness_id` | Doctor and witness pairs |
+| `phone`, `bank_account`, `address` | Links between strangers, and hidden chains |
+| `agent_id` | Agents behind linked groups or early claims |
+| `policy_id` | Stored in the graph |
+| `policy_start_date` | Early claims |
+| `admission_date`, `discharge_date` | One person in two hospitals at once |
+| `diagnosis_code`, `procedure_code` | Rare treatments and high amounts |
+
+Dates must use one format for the whole column: `YYYY-MM-DD`, or day first as `DD/MM/YYYY` or `DD-MM-YYYY`.
+
+## Measure accuracy against known outcomes
+Create an `outcomes.csv` with `claim_id,is_fraud` (1 or 0) for past claims, then run:
+
 ```
-Expected sample claim count: 120. The sample data is synthetic.
+python evaluate.py claims.csv outcomes.csv
+```
 
-## If the H2 JAR download is blocked
-Download the binary H2 2.6.260 JAR from the official H2 website or your organization's approved Maven mirror. Rename it `h2.jar` and put it in `lib/`. Then run `start_h2.bat`. No full installer is needed.
+This reports how many of the top 50 and 100 ranked claims were fraud. Include ordinary claims as well as investigated ones, or the result will be misleading. The bundled sample contains an obvious planted group, so a good result on it says nothing about real accuracy.
+
+## Dummy data and stress tests
+`data/dummy` holds 1,143 invented claims with 10 kinds of planted fraud, plus documents, questions and answer keys. See its README.
+
+- `python evaluate_dummy.py` shows which planted cases are found.
+- `python benchmark.py` tests invented hospitals and rings without contact details.
+
+Use both to catch mistakes after changing the scoring. Neither is evidence of real accuracy.
+
+## Where the AI is
+| File | Technique |
+|---|---|
+| `app/core.py` | Isolation Forest (machine learning) and the final score |
+| `app/evidence.py` | Rule-based evidence and reasons (not machine learning) |
+| `app/graph_engine.py` | Neo4j and built-in claims graph (not machine learning) |
+| `app/graph_analytics.py` | Rule-based graph and cluster analysis (not machine learning) |
+| `app/agents/` | The four agents (rules and statistics; optional Claude wording) |
+
+There is no Graph Neural Network. It needs many confirmed results to learn from.
+
+## Tests
+```
+python -m pytest
+python evaluate_agents.py
+```
+
+The second command prints a scorecard for each agent on invented data.
 
 ## Security and limitations
-This uses a local-only demo H2 server with a blank `sa` password for convenience. Do not expose ports 8082 or 9092 to other computers, and do not use real customer data in this demo. For production use credentials, restricted access, encryption, and approved data governance. Risk scores are heuristic rankings and cannot prove fraud. NetworkX still performs graph analysis; H2 persists claims, entity links, and risk results.
-
-## New: Historical analysis across uploads
-1. Start H2, FastAPI, and Streamlit as before.
-2. Analyze a CSV and click **Save analyzed claims to H2** to establish history.
-3. Upload a **different** batch of claims with new claim IDs, click **Analyze claims**, then click **Compare against H2 history**.
-4. See rescored current claims, shared historical providers/doctors/witnesses, and monthly historical claim volume.
-5. Do **not** click Save for the new batch until after comparison if you want to treat it as new data.
-
-The bundled sample can establish history, but to test cross-batch matching you need a second CSV with distinct claim IDs. A second example is included in `data/new_claims.csv`. Historical comparisons omit records with the same claim ID to prevent self-matching. H2 remains the source of stored records; NetworkX and Isolation Forest calculate the risk ranking. No real fraud outcome labels are included, so this is not a validated historical fraud-rate or detection-accuracy trend.
-
-## Preserve your existing H2 records when upgrading
-Stop the H2 server before copying the database file. Copy `data/darwin.mv.db` from your old `darwin-h2-python` folder into the new `darwin-h2-python/data/` folder. Do not copy while H2 is running. Keep a backup. If you do not copy the database, save the bundled sample again to create the historical baseline.
-
-## New: Advanced graph analytics and cluster review
-After clicking **Analyze claims**, scroll to **Advanced graph analytics and potential fraud rings**. The module finds connected components in the claim/entity network, highlights groups with at least 3 claims sharing at least 2 distinct entity types, and ranks claims by repeated entity frequencies. Export the ranking as CSV. This is explainable heuristic graph analysis, not a trained graph neural network. Results are for investigation support only.
-
-## Upgrading without losing H2 data
-Stop the old H2 server first. Back up `data/darwin.mv.db` and copy it from your previous project to the new project's `data/` folder. Also copy your existing `lib/h2.jar` if available, or run `setup_h2.bat`. Do not delete the old project until the new app runs and the H2 Console shows your saved records. Start H2 with `start_h2.bat`, then FastAPI and Streamlit in separate terminals, with `.venv` activated. If Java is not found, reopen Command Prompt after updating PATH and verify `java -version`.
-===========================================
-
-1. Where is AI used in Darwin?
-Your project has three main detection techniques:
-TechnologyWhat it does
-Isolation Forest (Machine Learning)
-Detects unusual insurance claim patterns
-Graph Analytics (NetworkX)
-Identifies suspicious connections between claims
-Graph Neural Network (PyTorch)
-Learns patterns from connected claims and entities
-Important: Graph Analytics uses algorithms and rules, while Isolation Forest and GNN use machine learning.
-2. How does AI work step by step?
-Step 1: Upload insurance claims
-You upload sample_claims.csv containing 120 synthetic insurance claims.
-Each claim contains:
-Claim ID
-Customer ID
-Provider ID
-Doctor ID
-Witness ID
-Claim amount
-Claim date
-Example:
-ClaimProviderDoctorWitnessAmount
-CLM001
-P01
-D01
-W01
-40,000
-CLM002
-P01
-D01
-W01
-45,000
-CLM003
-P01
-D01
-W01
-50,000
-Notice that all three claims share the same provider, doctor, and witness.
-Step 2: Graph Analytics identifies relationships
-NetworkX creates connections between claims and entities.
-It identifies:
-Claims sharing the same provider
-Claims sharing the same doctor
-Claims sharing the same witness
-Groups of interconnected claims
-For example, if 15 claims share the same provider, doctor, and witness, Darwin highlights that relationship.
-This helps identify potential coordinated fraud patterns.
-Step 3: Machine Learning identifies unusual claims
-Darwin uses an algorithm called Isolation Forest.
-It examines features such as:
-Claim amount
-Number of shared relationships
-Provider frequency
-Doctor frequency
-Witness frequency
-Size of the connected claim network
-Example:
-Suppose most claims are between ₹5,000 and ₹20,000.
-One claim is ₹90,000 and shares multiple entities with other claims.
-Isolation Forest may identify that claim as unusual.
-Darwin combines the anomaly signal with graph-based signals to generate a risk score.
-Step 4: Darwin generates a risk score
-Your application uses the following risk categories:
-Risk scoreRisk level
-0 to below 35
-Low
-35 to below 65
-Medium
-65 to 100
-High
-For example:
-CLM0015
-Risk score: 100
-Risk level: High
-Shared links: 42
-This means the claim has strong suspicious-pattern signals in the synthetic dataset.
-It does not mean there is a 100% chance of fraud.
-3. How does the Graph Neural Network work?
-Your project also includes an experimental Graph Neural Network (GNN).
-Think of it this way:
-Traditional machine learning examines the information associated with a claim.
-A GNN also considers information from connected entities.
-For example:
-Claim A is connected to Provider P01.
-Claim B is connected to Provider P01.
-Claim C is connected to Provider P01.
-All three claims share Doctor D01.
-The GNN processes these relationships to learn patterns across the network.
-What happens inside your GNN?
-NetworkX creates the graph.
-Claim and entity information is converted into numerical features.
-PyTorch processes the graph using two graph convolution layers.
-The model learns from synthetic demonstration labels.
-It generates a GNN demonstration score for each claim.
-Important: Your current GNN is experimental. It uses artificial labels rather than verified fraud outcomes, so its scores are not validated fraud predictions.
-4. What happens after AI detects suspicious claims?
-The AI doesn't automatically reject an insurance claim.
-Instead:
-Darwin displays the risk score.
-Investigators review suspicious relationships.
-Historical claims are checked using H2 Database.
-An investigation case can be created.
-The investigator records findings and updates the case status.
-This keeps the final decision with a human investigator.
-5. How to explain AI to your manager
-You can say:
-"AI plays an important role in our Darwin project.
-First, we upload insurance claims into the application.
-The system uses Graph Analytics to identify relationships between customers, hospitals, doctors, and witnesses.
-Then we use an Isolation Forest machine learning algorithm to identify unusual claim patterns.
-Based on the machine learning results and graph relationships, the system generates a risk score for each claim.
-We have also implemented an experimental Graph Neural Network that learns from connected claims and entities.
-When suspicious patterns are identified, the application highlights those claims for investigation.
-Finally, investigators can review the relationships, compare historical records, and create investigation cases.
-Currently, our AI models are demonstrated using synthetic insurance data. Real-world performance would need validation using confirmed fraud records."
-6. If your manager asks: "Where exactly is AI implemented in the code?"
-Show these files:
- 
-Python filePurpose
-app/core.py
-Isolation Forest machine learning and risk scoring
-app/graph_analytics.py
-Graph-based relationship and cluster analysis
-app/gnn.py
-Experimental Graph Neural Network
-app/evaluation.py
-Model evaluation and claim explanations
-dashboard.py
-Displays AI-generated results
+This is still a demo. It has logins, roles and a log, but the database is not encrypted (apart from scrambled contact details), there is no HTTPS, and nobody has done a security review. Keep it on one computer and do not use real customer data yet. Risk scores are rankings and cannot prove fraud.

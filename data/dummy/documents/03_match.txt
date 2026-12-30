@@ -1,0 +1,11 @@
+SAMPLE HOSPITAL CLAIM FORM - DUMMY DATA
+Claim ID: DM00029
+Patient ID: C1485
+Hospital ID: H5399
+Doctor ID: D3947
+Witness ID: W2567
+Diagnosis code: S82
+Procedure code: PR301
+Total amount: Rs. 83,020.00
+Claim date: 15/01/2025
+Policy start date: 06/05/2023

@@ -9,6 +9,10 @@ streamlit>=1.30,<2
 pyarrow>=14,<21
 plotly>=5.18,<7
 requests>=2.31,<3
-JayDeBeApi>=1.2.3,<2
-JPype1>=1.5,<2
 pytest>=8,<10
+pypdf>=5,<7
+python-docx>=1.1,<2
+neo4j>=5.20,<7
+pytesseract>=0.3.10,<1
+pdf2image>=1.17,<2
+# Optional: anthropic (Claude wording)

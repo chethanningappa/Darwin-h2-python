@@ -1,0 +1,10 @@
+diagnosis_code,diagnosis,procedure_code,procedure,typical_amount,typical_days
+A90,Dengue fever,PR101,Fever ward care,35000,4
+J18,Pneumonia,PR102,Chest infection care,48000,5
+K35,Appendicitis,PR201,Appendix surgery,75000,3
+K80,Gallstones,PR202,Gallbladder surgery,85000,3
+H25,Cataract,PR203,Cataract surgery,32000,1
+S82,Leg fracture,PR301,Fracture repair,95000,5
+O82,Caesarean birth,PR302,Caesarean delivery,70000,4
+I21,Heart attack,PR401,Heart stent,210000,5
+N18,Kidney disease,PR501,Dialysis session,3500,0

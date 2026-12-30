@@ -1,0 +1,201 @@
+pair_id,name_a,birth_date_a,phone_a,address_a,name_b,birth_date_b,phone_b,address_b,same_person,why
+PAIR001,Kavitha Fernandes,1962-05-15,1009114769,"House 65, Sample Nagar 7, Hubballi",Fernandes Kavitha,1962-05-15,1009114769,"House 65, Sample Nagar 7, Hubballi",1,name order
+PAIR002,Deepa Bhat,1951-01-11,1010959896,"House 103, Sample Nagar 8, Mangaluru",Priya Bhat,1978-01-11,1010959896,"House 103, Sample Nagar 8, Mangaluru",0,parent and child
+PAIR003,Anjali Fernandes,1996-04-16,1009558233,"House 112, Sample Nagar 7, Chennai",A. Fernandes,1996-04-16,1009558233,"House 112, Sample Nagar 7, Chennai",1,initial
+PAIR004,Meena Patil,1987-09-10,1009019741,"House 55, Sample Nagar 7, Mysuru",Patil Meena,1987-09-10,1009019741,"House 55, Sample Nagar 7, Mysuru",1,name order
+PAIR005,Sunitha Shetty,1979-08-23,1010342214,"House 25, Sample Nagar 8, Mysuru",Harish Shetty,1979-12-09,1010342214,"House 25, Sample Nagar 8, Mysuru",0,husband and wife
+PAIR006,Venkatesh Murthy,1955-06-09,1010944058,"House 101, Sample Nagar 8, Bengaluru",Venkatesh Murthy,1965-06-06,1010951977,"House 102, Sample Nagar 8, Mysuru",0,same name
+PAIR007,Harish Khan,1984-08-12,1011260818,"House 141, Sample Nagar 8, Pune",Harish Khan,1972-02-10,1011268737,"House 142, Sample Nagar 8, Mysuru",0,same name
+PAIR008,Joseph Kumar,1970-02-03,1009518638,"House 108, Sample Nagar 7, Chennai",Joseph Kumar,1970-02-03,1009526557,"House 108, Sample Nagar 7, Chennai",1,new phone
+PAIR009,Sunitha Fernandes,2000-07-23,1010057130,"House 169, Sample Nagar 7, Chennai",Arjun Bhat,1963-07-22,1010065049,"House 170, Sample Nagar 7, Mangaluru",0,unrelated
+PAIR010,Anjali Iyer,2000-03-01,1010009616,"House 163, Sample Nagar 7, Hubballi",Ramesh Iyer,2027-03-01,1010009616,"House 163, Sample Nagar 7, Hubballi",0,parent and child
+PAIR011,Mohammed Bhat,1998-07-28,1010880706,"House 93, Sample Nagar 8, Bengaluru",Meena Bhat,2025-07-28,1010880706,"House 93, Sample Nagar 8, Bengaluru",0,parent and child
+PAIR012,Mohammed Fernandes,1951-11-10,1010072968,"House 171, Sample Nagar 7, Mysuru",Mohammed Fernandes,1991-04-07,1010080887,"House 172, Sample Nagar 7, Mysuru",0,same name
+PAIR013,Priya Gowda,1967-10-13,1009684937,"House 125, Sample Nagar 7, Hubballi",Gowda Priya,1967-10-13,1009684937,"House 125, Sample Nagar 7, Hubballi",1,name order
+PAIR014,Suresh Kumar,1988-02-05,1009328582,"House 88, Sample Nagar 7, Chennai",Suresh Kumar,1988-02-05,1009336501,"House 88, Sample Nagar 7, Chennai",1,new phone
+PAIR015,Lakshmi Khan,1973-07-01,1011387522,"House 157, Sample Nagar 8, Bengaluru",Lakshmee Khan,1954-05-12,1011395441,"House 158, Sample Nagar 8, Mysuru",0,similar name
+PAIR016,Lakshmi Iyer,1988-04-13,1009700775,"House 127, Sample Nagar 7, Mysuru",L. Iyer,1988-04-13,1009700775,"House 127, Sample Nagar 7, Mysuru",1,initial
+PAIR017,Venkatesh Murthy,1980-11-07,1009368177,"House 92, Sample Nagar 7, Hubballi",V. Murthy,1980-11-07,1009368177,"House 92, Sample Nagar 7, Hubballi",1,initial
+PAIR018,Deepa Bhat,1969-06-22,1010484756,"House 43, Sample Nagar 8, Hubballi",Sunitha Bhat,1996-06-22,1010484756,"House 43, Sample Nagar 8, Hubballi",0,parent and child
+PAIR019,Meena Rao,1976-04-07,1010437242,"House 37, Sample Nagar 8, Hubballi",Mina Rao,1963-04-20,1010445161,"House 38, Sample Nagar 8, Mysuru",0,similar name
+PAIR020,Fathima Rao,1953-07-28,1010975734,"House 105, Sample Nagar 8, Pune",Arjun Rao,1987-12-16,1010975734,"House 105, Sample Nagar 8, Pune",0,husband and wife
+PAIR021,Lakshmi Khan,1979-08-21,1009993778,"House 161, Sample Nagar 7, Mysuru",Lakshmi Khan,1999-10-08,1010001697,"House 162, Sample Nagar 7, Mangaluru",0,same name
+PAIR022,Mohammed Fernandes,1966-11-09,1010532270,"House 49, Sample Nagar 8, Chennai",Lakshmi Murthy,1965-10-11,1010540189,"House 50, Sample Nagar 8, Hubballi",0,unrelated
+PAIR023,Venkatesh Iyer,2002-02-14,1009423610,"House 98, Sample Nagar 7, Pune",Venkatesh Iyer,2002-02-14,1009431529,"House 98, Sample Nagar 7, Pune",1,new phone
+PAIR024,Lakshmi Naik,1968-09-19,1010516432,"House 47, Sample Nagar 8, Chennai",Laakshmi Naik,1980-01-28,1010524351,"House 48, Sample Nagar 8, Pune",0,similar name
+PAIR025,Deepa Gowda,1990-04-28,1009795803,"House 137, Sample Nagar 7, Pune",D. Gowda,1990-04-28,1009795803,"House 137, Sample Nagar 7, Pune",1,initial
+PAIR026,Lakshmi Reddy,2001-01-06,1011308332,"House 147, Sample Nagar 8, Mysuru",Lakshmee Reddy,1983-02-09,1011316251,"House 148, Sample Nagar 8, Bengaluru",0,similar name
+PAIR027,Deepa Rao,1978-08-25,1009613666,"House 118, Sample Nagar 7, Mangaluru",Deepa Rao,1978-08-25,1009621585,"House 118, Sample Nagar 7, Mangaluru",1,new phone
+PAIR028,Kavitha Khan,1973-09-20,1009581990,"House 114, Sample Nagar 7, Mangaluru",Kavitha Khan,1973-09-20,1009581990,"H.No 114, Sample Ngr 7, Mangaluru",1,short address
+PAIR029,Lakshmi Khan,1959-02-25,1009281068,"House 83, Sample Nagar 7, Chennai",Lakshmi Khan,1959-02-25,1009288987,"House 83, Sample Nagar 7, Chennai",1,new phone
+PAIR030,Lakshmi Reddy,1966-06-14,1010183834,"House 5, Sample Nagar 8, Hubballi",Ramesh Reddy,1975-11-02,1010183834,"House 5, Sample Nagar 8, Hubballi",0,husband and wife
+PAIR031,Harish Gowda,1983-03-27,1010864868,"House 91, Sample Nagar 8, Pune",Harish Gowda,1959-03-18,1010872787,"House 92, Sample Nagar 8, Bengaluru",0,same name
+PAIR032,Manjunath Fernandes,2000-04-12,1011054924,"House 115, Sample Nagar 8, Bengaluru",Anjali Fernandes,1963-04-05,1011054924,"House 115, Sample Nagar 8, Bengaluru",0,husband and wife
+PAIR033,Suresh Naik,1992-12-17,1010849030,"House 89, Sample Nagar 8, Bengaluru",Ramesh Bhat,1981-06-11,1010856949,"House 90, Sample Nagar 8, Mangaluru",0,unrelated
+PAIR034,Anjali Rao,1955-03-22,1010104644,"House 175, Sample Nagar 7, Mangaluru",Meena Rao,1968-11-09,1010104644,"House 175, Sample Nagar 7, Mangaluru",0,husband and wife
+PAIR035,Harish Gowda,1958-08-11,1009962102,"House 157, Sample Nagar 7, Pune",Haarish Gowda,1990-11-13,1009970021,"House 158, Sample Nagar 7, Bengaluru",0,similar name
+PAIR036,Harish Murthy,1999-10-20,1009534476,"House 109, Sample Nagar 7, Mysuru",Harish Murthy,1999-10-20,1009534476,"H.No 109, Sample Ngr 7, Mysuru",1,short address
+PAIR037,Venkatesh Gowda,2000-11-25,1010769840,"House 79, Sample Nagar 8, Mysuru",Ramesh Naik,1958-10-15,1010777759,"House 80, Sample Nagar 8, Pune",0,unrelated
+PAIR038,Deepa Patil,1956-11-06,1009566152,"House 113, Sample Nagar 7, Chennai",Deepa Patil,1956-11-06,1009574071,"House 113, Sample Nagar 7, Chennai",1,new phone
+PAIR039,Fathima Khan,1974-09-09,1009106850,"House 64, Sample Nagar 7, Pune",Fathima Khan,1974-09-09,1009106850,"H.No 64, Sample Ngr 7, Pune",1,short address
+PAIR040,Meena Shetty,1970-03-19,1011118276,"House 123, Sample Nagar 8, Bengaluru",Mohammed Shetty,1997-03-19,1011118276,"House 123, Sample Nagar 8, Bengaluru",0,parent and child
+PAIR041,Suresh Reddy,1970-04-08,1010247186,"House 13, Sample Nagar 8, Bengaluru",Joseph Reddy,1997-04-08,1010247186,"House 13, Sample Nagar 8, Bengaluru",0,parent and child
+PAIR042,Sunitha Khan,1998-07-12,1009692856,"House 126, Sample Nagar 7, Hubballi",Sunithaa Khan,1998-07-12,1009692856,"House 126, Sample Nagar 7, Hubballi",1,spelling
+PAIR043,Fathima Gowda,1977-01-15,1008964308,"House 49, Sample Nagar 7, Mysuru",Fathima Gowda,1977-01-15,1008964308,"H.No 49, Sample Ngr 7, Mysuru",1,short address
+PAIR044,Ramesh Fernandes,1986-06-03,1011181628,"House 131, Sample Nagar 8, Mysuru",Ramesh Fernandes,1969-10-20,1011189547,"House 132, Sample Nagar 8, Hubballi",0,same name
+PAIR045,Kavitha Khan,1969-12-19,1009376096,"House 93, Sample Nagar 7, Chennai",Kavitha Khan,1969-12-19,1009384015,"House 93, Sample Nagar 7, Chennai",1,new phone
+PAIR046,Manjunath Bhat,1981-12-11,1009391934,"House 94, Sample Nagar 7, Mangaluru",Manjunath Bhat,1981-12-11,1009391934,"H.No 94, Sample Ngr 7, Mangaluru",1,short address
+PAIR047,Venkatesh Khan,1968-04-19,1009597828,"House 116, Sample Nagar 7, Mangaluru",Venkaatesh Khan,1968-04-19,1009597828,"House 116, Sample Nagar 7, Mangaluru",1,spelling
+PAIR048,Priya Iyer,2001-03-01,1011007410,"House 109, Sample Nagar 8, Mysuru",Mohammed Shetty,1984-03-16,1011015329,"House 110, Sample Nagar 8, Pune",0,unrelated
+PAIR049,Lakshmi Shetty,1959-03-11,1010690650,"House 69, Sample Nagar 8, Mangaluru",Arjun Bhat,1970-01-24,1010698569,"House 70, Sample Nagar 8, Mysuru",0,unrelated
+PAIR050,Arjun Shetty,1973-12-04,1011371684,"House 155, Sample Nagar 8, Mysuru",Priya Shetty,1991-02-01,1011371684,"House 155, Sample Nagar 8, Mysuru",0,husband and wife
+PAIR051,Sunitha Murthy,1959-01-08,1010785678,"House 81, Sample Nagar 8, Hubballi",Sunitha Murthy,1983-02-09,1010793597,"House 82, Sample Nagar 8, Mysuru",0,same name
+PAIR052,Meena Fernandes,1965-10-21,1008980146,"House 51, Sample Nagar 7, Bengaluru",Meenaa Fernandes,1965-10-21,1008980146,"House 51, Sample Nagar 7, Bengaluru",1,spelling
+PAIR053,Arjun Iyer,1953-12-27,1011070762,"House 117, Sample Nagar 8, Chennai",Arjuna Iyer,1989-04-19,1011078681,"House 118, Sample Nagar 8, Mangaluru",0,similar name
+PAIR054,Deepa Iyer,1985-04-20,1009851236,"House 143, Sample Nagar 7, Mysuru",Fathima Iyer,2012-04-20,1009851236,"House 143, Sample Nagar 7, Mysuru",0,parent and child
+PAIR055,Lakshmi Naik,1968-01-27,1009233554,"House 78, Sample Nagar 7, Hubballi",Lakshmi Naik,1968-01-27,1009241473,"House 78, Sample Nagar 7, Hubballi",1,new phone
+PAIR056,Sunitha Khan,1992-07-18,1009162283,"House 70, Sample Nagar 7, Bengaluru",Khan Sunitha,1992-07-18,1009162283,"House 70, Sample Nagar 7, Bengaluru",1,name order
+PAIR057,Fathima Fernandes,1957-07-16,1008916794,"House 44, Sample Nagar 7, Chennai",Fathima Fernandes,1957-07-16,1008916794,"H.No 44, Sample Ngr 7, Chennai",1,short address
+PAIR058,Lakshmi Shetty,1996-01-11,1009043498,"House 58, Sample Nagar 7, Bengaluru",Lakshmi Shetty,1996-01-11,1009051417,"House 58, Sample Nagar 7, Bengaluru",1,new phone
+PAIR059,Kavitha Murthy,1988-10-13,1009819560,"House 139, Sample Nagar 7, Mangaluru",Kavitha Murthy,1988-10-13,1009819560,"H.No 139, Sample Ngr 7, Mangaluru",1,short address
+PAIR060,Priya Fernandes,1998-08-15,1011086600,"House 119, Sample Nagar 8, Mysuru",Meena Khan,1960-10-05,1011094519,"House 120, Sample Nagar 8, Bengaluru",0,unrelated
+PAIR061,Mohammed Bhat,1979-06-02,1008995984,"House 53, Sample Nagar 7, Chennai",Mohammed Bhat,1979-06-02,1009003903,"House 53, Sample Nagar 7, Chennai",1,new phone
+PAIR062,Lakshmi Shetty,1997-01-09,1008972227,"House 50, Sample Nagar 7, Hubballi",Shetty Lakshmi,1997-01-09,1008972227,"House 50, Sample Nagar 7, Hubballi",1,name order
+PAIR063,Kavitha Rao,1965-08-23,1008940551,"House 47, Sample Nagar 7, Bengaluru",K. Rao,1965-08-23,1008940551,"House 47, Sample Nagar 7, Bengaluru",1,initial
+PAIR064,Joseph Shetty,1966-09-15,1009779965,"House 135, Sample Nagar 7, Mysuru",Shetty Joseph,1966-09-15,1009779965,"House 135, Sample Nagar 7, Mysuru",1,name order
+PAIR065,Mohammed Patil,1966-03-15,1009249392,"House 79, Sample Nagar 7, Pune",Mohammed Patil,1966-03-15,1009249392,"H.No 79, Sample Ngr 7, Pune",1,short address
+PAIR066,Fathima Reddy,1985-06-14,1009645342,"House 121, Sample Nagar 7, Mysuru",Faathima Reddy,1985-06-14,1009645342,"House 121, Sample Nagar 7, Mysuru",1,spelling
+PAIR067,Ramesh Naik,1966-03-28,1011403360,"House 159, Sample Nagar 8, Pune",Harish Rao,1988-02-26,1011411279,"House 160, Sample Nagar 8, Bengaluru",0,unrelated
+PAIR068,Fathima Fernandes,1981-12-13,1009502800,"House 106, Sample Nagar 7, Bengaluru",Fatima Fernandes,1981-12-13,1009502800,"House 106, Sample Nagar 7, Bengaluru",1,spelling
+PAIR069,Meena Bhat,2003-10-04,1009661180,"House 123, Sample Nagar 7, Hubballi",Meena Bhat,2003-10-04,1009669099,"House 123, Sample Nagar 7, Hubballi",1,new phone
+PAIR070,Meena Iyer,1997-08-22,1009787884,"House 136, Sample Nagar 7, Mysuru",Meenaa Iyer,1997-08-22,1009787884,"House 136, Sample Nagar 7, Mysuru",1,spelling
+PAIR071,Ramesh Rao,1994-11-04,1009653261,"House 122, Sample Nagar 7, Pune",R. Rao,1994-11-04,1009653261,"House 122, Sample Nagar 7, Pune",1,initial
+PAIR072,Anjali Bhat,1987-06-12,1010167996,"House 3, Sample Nagar 8, Hubballi",Joseph Bhat,2014-06-12,1010167996,"House 3, Sample Nagar 8, Hubballi",0,parent and child
+PAIR073,Suresh Rao,1981-07-20,1010738164,"House 75, Sample Nagar 8, Hubballi",Venkatesh Rao,1994-10-08,1010738164,"House 75, Sample Nagar 8, Hubballi",0,husband and wife
+PAIR074,Meena Reddy,1961-07-17,1009217716,"House 76, Sample Nagar 7, Mysuru",Meenaa Reddy,1961-07-17,1009217716,"House 76, Sample Nagar 7, Mysuru",1,spelling
+PAIR075,Fathima Murthy,1966-07-10,1009605747,"House 117, Sample Nagar 7, Mysuru",F. Murthy,1966-07-10,1009605747,"House 117, Sample Nagar 7, Mysuru",1,initial
+PAIR076,Suresh Kumar,1953-12-01,1009494881,"House 105, Sample Nagar 7, Chennai",Kumar Suresh,1953-12-01,1009494881,"House 105, Sample Nagar 7, Chennai",1,name order
+PAIR077,Anjali Shetty,1951-11-10,1011213304,"House 135, Sample Nagar 8, Mysuru",Fathima Shetty,1984-09-23,1011213304,"House 135, Sample Nagar 8, Mysuru",0,husband and wife
+PAIR078,Fathima Bhat,1987-07-11,1011165790,"House 129, Sample Nagar 8, Chennai",Mohammed Shetty,1954-11-04,1011173709,"House 130, Sample Nagar 8, Mysuru",0,unrelated
+PAIR079,Mohammed Iyer,2002-10-24,1010674812,"House 67, Sample Nagar 8, Mysuru",Mohd Iyer,1987-05-23,1010682731,"House 68, Sample Nagar 8, Mangaluru",0,similar name
+PAIR080,Sunitha Bhat,1953-12-08,1009138526,"House 68, Sample Nagar 7, Pune",Sunitha Bhat,1953-12-08,1009146445,"House 68, Sample Nagar 7, Pune",1,new phone
+PAIR081,Harish Naik,1992-09-25,1009344420,"House 89, Sample Nagar 7, Chennai",Harish Naik,1992-09-25,1009344420,"H.No 89, Sample Ngr 7, Chennai",1,short address
+PAIR082,Joseph Reddy,1979-03-12,1010627298,"House 61, Sample Nagar 8, Pune",Joseph Reddy,1994-07-04,1010635217,"House 62, Sample Nagar 8, Chennai",0,same name
+PAIR083,Venkatesh Naik,1975-07-20,1009542395,"House 110, Sample Nagar 7, Bengaluru",Naik Venkatesh,1975-07-20,1009542395,"House 110, Sample Nagar 7, Bengaluru",1,name order
+PAIR084,Meena Murthy,1968-12-25,1009914588,"House 151, Sample Nagar 7, Chennai",Meena Murthy,1987-03-15,1009922507,"House 152, Sample Nagar 7, Pune",0,same name
+PAIR085,Venkatesh Patil,1989-09-25,1009201878,"House 74, Sample Nagar 7, Chennai",Venkatesh Patil,1989-09-25,1009201878,"H.No 74, Sample Ngr 7, Chennai",1,short address
+PAIR086,Priya Gowda,2000-07-15,1010817354,"House 85, Sample Nagar 8, Pune",Fathima Gowda,2004-06-26,1010817354,"House 85, Sample Nagar 8, Pune",0,husband and wife
+PAIR087,Arjun Naik,1977-05-09,1011276656,"House 143, Sample Nagar 8, Chennai",Anjali Naik,2004-05-09,1011276656,"House 143, Sample Nagar 8, Chennai",0,parent and child
+PAIR088,Lakshmi Patil,1976-12-23,1008948470,"House 48, Sample Nagar 7, Mysuru",Lakshmi Patil,1976-12-23,1008956389,"House 48, Sample Nagar 7, Mysuru",1,new phone
+PAIR089,Anjali Naik,1989-01-28,1009178121,"House 72, Sample Nagar 7, Pune",A. Naik,1989-01-28,1009178121,"House 72, Sample Nagar 7, Pune",1,initial
+PAIR090,Joseph Gowda,1969-04-28,1009772046,"House 134, Sample Nagar 7, Mysuru",Joseph Gowda,1969-04-28,1009772046,"H.No 134, Sample Ngr 7, Mysuru",1,short address
+PAIR091,Kavitha Shetty,1996-02-25,1009273149,"House 82, Sample Nagar 7, Chennai",K. Shetty,1996-02-25,1009273149,"House 82, Sample Nagar 7, Chennai",1,initial
+PAIR092,Ramesh Murthy,2000-01-07,1010263024,"House 15, Sample Nagar 8, Mysuru",Arjun Murthy,1983-10-01,1010263024,"House 15, Sample Nagar 8, Mysuru",0,husband and wife
+PAIR093,Kavitha Rao,1981-07-08,1011244980,"House 139, Sample Nagar 8, Mangaluru",Fathima Reddy,1965-11-17,1011252899,"House 140, Sample Nagar 8, Pune",0,unrelated
+PAIR094,Ramesh Khan,1957-03-15,1010373890,"House 29, Sample Nagar 8, Bengaluru",Suresh Khan,1997-09-15,1010381809,"House 30, Sample Nagar 8, Mysuru",0,unrelated
+PAIR095,Anjali Iyer,2002-08-28,1009225635,"House 77, Sample Nagar 7, Hubballi",A. Iyer,2002-08-28,1009225635,"House 77, Sample Nagar 7, Hubballi",1,initial
+PAIR096,Fathima Gowda,1983-02-13,1009463205,"House 102, Sample Nagar 7, Bengaluru",F. Gowda,1983-02-13,1009463205,"House 102, Sample Nagar 7, Bengaluru",1,initial
+PAIR097,Meena Shetty,1991-09-22,1009399853,"House 95, Sample Nagar 7, Mangaluru",Shetty Meena,1991-09-22,1009399853,"House 95, Sample Nagar 7, Mangaluru",1,name order
+PAIR098,Venkatesh Naik,1999-01-03,1011023248,"House 111, Sample Nagar 8, Bengaluru",Venkatesh Naik,2000-08-23,1011031167,"House 112, Sample Nagar 8, Hubballi",0,same name
+PAIR099,Harish Gowda,1982-11-13,1009724532,"House 129, Sample Nagar 7, Chennai",Harish Gowda,1982-11-13,1009724532,"H.No 129, Sample Ngr 7, Chennai",1,short address
+PAIR100,Priya Fernandes,1975-05-05,1009265230,"House 81, Sample Nagar 7, Hubballi",Priyaa Fernandes,1975-05-05,1009265230,"House 81, Sample Nagar 7, Hubballi",1,spelling
+PAIR101,Joseph Murthy,1978-09-28,1009756208,"House 133, Sample Nagar 7, Hubballi",Joseph Murthy,1978-09-28,1009764127,"House 133, Sample Nagar 7, Hubballi",1,new phone
+PAIR102,Suresh Bhat,1967-06-11,1010120482,"House 177, Sample Nagar 7, Bengaluru",Sures Bhat,1959-06-19,1010128401,"House 178, Sample Nagar 7, Chennai",0,similar name
+PAIR103,Priya Murthy,1963-01-21,1009186040,"House 73, Sample Nagar 7, Mangaluru",Priya Murthy,1963-01-21,1009193959,"House 73, Sample Nagar 7, Mangaluru",1,new phone
+PAIR104,Kavitha Fernandes,1975-06-05,1010896544,"House 95, Sample Nagar 8, Chennai",Sunitha Fernandes,1984-12-10,1010896544,"House 95, Sample Nagar 8, Chennai",0,husband and wife
+PAIR105,Meena Murthy,1987-11-18,1009320663,"House 87, Sample Nagar 7, Mangaluru",M. Murthy,1987-11-18,1009320663,"House 87, Sample Nagar 7, Mangaluru",1,initial
+PAIR106,Venkatesh Naik,1997-05-25,1009748289,"House 132, Sample Nagar 7, Chennai",V. Naik,1997-05-25,1009748289,"House 132, Sample Nagar 7, Chennai",1,initial
+PAIR107,Ramesh Rao,1980-01-25,1009439448,"House 99, Sample Nagar 7, Mangaluru",Ramesh Rao,1980-01-25,1009439448,"H.No 99, Sample Ngr 7, Mangaluru",1,short address
+PAIR108,Manjunath Patil,1996-02-02,1008900956,"House 43, Sample Nagar 7, Bengaluru",Manjunath Patil,1996-02-02,1008908875,"House 43, Sample Nagar 7, Bengaluru",1,new phone
+PAIR109,Joseph Iyer,1999-12-15,1009677018,"House 124, Sample Nagar 7, Pune",Joseph Iyer,1999-12-15,1009677018,"H.No 124, Sample Ngr 7, Pune",1,short address
+PAIR110,Kavitha Khan,2002-02-16,1009589909,"House 115, Sample Nagar 7, Mysuru",Khan Kavitha,2002-02-16,1009589909,"House 115, Sample Nagar 7, Mysuru",1,name order
+PAIR111,Mohammed Murthy,1969-05-27,1009946264,"House 155, Sample Nagar 7, Pune",Deepa Murthy,1983-08-16,1009946264,"House 155, Sample Nagar 7, Pune",0,husband and wife
+PAIR112,Lakshmi Shetty,1985-09-12,1011340008,"House 151, Sample Nagar 8, Chennai",Lakshmi Shetty,1973-09-01,1011347927,"House 152, Sample Nagar 8, Mangaluru",0,same name
+PAIR113,Meena Rao,2004-11-06,1010754002,"House 77, Sample Nagar 8, Bengaluru",Meenaa Rao,1963-02-17,1010761921,"House 78, Sample Nagar 8, Hubballi",0,similar name
+PAIR114,Meena Gowda,1981-11-05,1009510719,"House 107, Sample Nagar 7, Chennai",M. Gowda,1981-11-05,1009510719,"House 107, Sample Nagar 7, Chennai",1,initial
+PAIR115,Sunitha Iyer,1983-02-05,1009407772,"House 96, Sample Nagar 7, Chennai",Sunita Iyer,1983-02-05,1009407772,"House 96, Sample Nagar 7, Chennai",1,spelling
+PAIR116,Ramesh Khan,1989-04-16,1008924713,"House 45, Sample Nagar 7, Bengaluru",Khan Ramesh,1989-04-16,1008924713,"House 45, Sample Nagar 7, Bengaluru",1,name order
+PAIR117,Meena Reddy,1971-05-08,1009835398,"House 141, Sample Nagar 7, Mangaluru",Meena Reddy,1992-08-04,1009843317,"House 142, Sample Nagar 7, Hubballi",0,same name
+PAIR118,Deepa Rao,1992-07-24,1009027660,"House 56, Sample Nagar 7, Mangaluru",Deepaa Rao,1992-07-24,1009027660,"House 56, Sample Nagar 7, Mangaluru",1,spelling
+PAIR119,Joseph Iyer,1998-08-07,1010991572,"House 107, Sample Nagar 8, Hubballi",Josepha Iyer,2002-03-27,1010999491,"House 108, Sample Nagar 8, Mysuru",0,similar name
+PAIR120,Deepa Reddy,2000-02-13,1008893037,"House 42, Sample Nagar 7, Mangaluru",D. Reddy,2000-02-13,1008893037,"House 42, Sample Nagar 7, Mangaluru",1,initial
+PAIR121,Suresh Rao,2001-05-19,1010231348,"House 11, Sample Nagar 8, Hubballi",Suresh Rao,1987-06-05,1010239267,"House 12, Sample Nagar 8, Pune",0,same name
+PAIR122,Lakshmi Kumar,1954-07-13,1010405566,"House 33, Sample Nagar 8, Mangaluru",Fathima Kumar,1981-07-13,1010405566,"House 33, Sample Nagar 8, Mangaluru",0,parent and child
+PAIR123,Harish Iyer,1952-05-08,1010389728,"House 31, Sample Nagar 8, Pune",Harish Iyer,1991-12-16,1010397647,"House 32, Sample Nagar 8, Pune",0,same name
+PAIR124,Ramesh Fernandes,2003-11-01,1009083093,"House 62, Sample Nagar 7, Pune",R. Fernandes,2003-11-01,1009083093,"House 62, Sample Nagar 7, Pune",1,initial
+PAIR125,Lakshmi Naik,1967-01-28,1009075174,"House 61, Sample Nagar 7, Mangaluru",Laakshmi Naik,1967-01-28,1009075174,"House 61, Sample Nagar 7, Mangaluru",1,spelling
+PAIR126,Meena Naik,1993-12-18,1008988065,"House 52, Sample Nagar 7, Mangaluru",M. Naik,1993-12-18,1008988065,"House 52, Sample Nagar 7, Mangaluru",1,initial
+PAIR127,Meena Iyer,1971-08-07,1009059336,"House 59, Sample Nagar 7, Chennai",Meena Iyer,1971-08-07,1009059336,"H.No 59, Sample Ngr 7, Chennai",1,short address
+PAIR128,Joseph Kumar,1989-01-27,1010548108,"House 51, Sample Nagar 8, Hubballi",Joseph Kumar,2003-07-06,1010556027,"House 52, Sample Nagar 8, Mysuru",0,same name
+PAIR129,Meena Reddy,2004-10-06,1009550314,"House 111, Sample Nagar 7, Mangaluru",Mina Reddy,2004-10-06,1009550314,"House 111, Sample Nagar 7, Mangaluru",1,spelling
+PAIR130,Priya Reddy,2004-04-08,1010358052,"House 27, Sample Nagar 8, Hubballi",Preeya Reddy,1981-01-02,1010365971,"House 28, Sample Nagar 8, Mysuru",0,similar name
+PAIR131,Lakshmi Naik,1962-10-12,1010912382,"House 97, Sample Nagar 8, Bengaluru",Lakshmee Naik,1986-05-12,1010920301,"House 98, Sample Nagar 8, Mangaluru",0,similar name
+PAIR132,Joseph Patil,1958-01-11,1011149952,"House 127, Sample Nagar 8, Bengaluru",Josepha Patil,1962-03-06,1011157871,"House 128, Sample Nagar 8, Bengaluru",0,similar name
+PAIR133,Arjun Reddy,1969-04-28,1011039086,"House 113, Sample Nagar 8, Hubballi",Fathima Reddy,1996-04-28,1011039086,"House 113, Sample Nagar 8, Hubballi",0,parent and child
+PAIR134,Meena Rao,1964-02-05,1009629504,"House 119, Sample Nagar 7, Mangaluru",Meena Rao,1964-02-05,1009629504,"H.No 119, Sample Ngr 7, Mangaluru",1,short address
+PAIR135,Ramesh Reddy,1989-12-26,1009304825,"House 85, Sample Nagar 7, Chennai",Reddy Ramesh,1989-12-26,1009304825,"House 85, Sample Nagar 7, Chennai",1,name order
+PAIR136,Meena Gowda,1953-05-17,1009360258,"House 91, Sample Nagar 7, Hubballi",Meenaa Gowda,1953-05-17,1009360258,"House 91, Sample Nagar 7, Hubballi",1,spelling
+PAIR137,Ramesh Iyer,1969-01-26,1011324170,"House 149, Sample Nagar 8, Chennai",Priya Fernandes,1969-11-06,1011332089,"House 150, Sample Nagar 8, Hubballi",0,unrelated
+PAIR138,Mohammed Rao,1964-05-06,1009091012,"House 63, Sample Nagar 7, Mangaluru",Mohammed Rao,1964-05-06,1009098931,"House 63, Sample Nagar 7, Mangaluru",1,new phone
+PAIR139,Harish Iyer,1966-07-10,1010025454,"House 165, Sample Nagar 7, Pune",Ramesh Iyer,1998-06-08,1010025454,"House 165, Sample Nagar 7, Pune",0,husband and wife
+PAIR140,Lakshmi Fernandes,1986-06-16,1010595622,"House 57, Sample Nagar 8, Bengaluru",Laakshmi Fernandes,1971-01-04,1010603541,"House 58, Sample Nagar 8, Mangaluru",0,similar name
+PAIR141,Fathima Khan,1973-07-19,1009130607,"House 67, Sample Nagar 7, Chennai",F. Khan,1973-07-19,1009130607,"House 67, Sample Nagar 7, Chennai",1,initial
+PAIR142,Anjali Murthy,1973-11-03,1010579784,"House 55, Sample Nagar 8, Mysuru",Venkatesh Murthy,1993-05-20,1010579784,"House 55, Sample Nagar 8, Mysuru",0,husband and wife
+PAIR143,Kavitha Reddy,1993-02-15,1010801516,"House 83, Sample Nagar 8, Mysuru",Arjun Reddy,2020-02-15,1010801516,"House 83, Sample Nagar 8, Mysuru",0,parent and child
+PAIR144,Meena Bhat,1979-07-23,1009827479,"House 140, Sample Nagar 7, Mysuru",Bhat Meena,1979-07-23,1009827479,"House 140, Sample Nagar 7, Mysuru",1,name order
+PAIR145,Mohammed Fernandes,1995-03-27,1009740370,"House 131, Sample Nagar 7, Chennai",Mohaammed Fernandes,1995-03-27,1009740370,"House 131, Sample Nagar 7, Chennai",1,spelling
+PAIR146,Lakshmi Fernandes,1993-10-01,1009170202,"House 71, Sample Nagar 7, Chennai",Laksmi Fernandes,1993-10-01,1009170202,"House 71, Sample Nagar 7, Chennai",1,spelling
+PAIR147,Manjunath Shetty,1955-05-26,1009486962,"House 104, Sample Nagar 7, Pune",Manjunath Shetty,1955-05-26,1009486962,"H.No 104, Sample Ngr 7, Pune",1,short address
+PAIR148,Manjunath Naik,1963-12-15,1010136320,"House 179, Sample Nagar 7, Mysuru",Manjunath Naik,1952-04-28,1010144239,"House 180, Sample Nagar 7, Mangaluru",0,unrelated
+PAIR149,Fathima Gowda,1997-01-03,1009067255,"House 60, Sample Nagar 7, Chennai",Gowda Fathima,1997-01-03,1009067255,"House 60, Sample Nagar 7, Chennai",1,name order
+PAIR150,Suresh Naik,2001-07-20,1008885118,"House 41, Sample Nagar 7, Mysuru",Sures Naik,2001-07-20,1008885118,"House 41, Sample Nagar 7, Mysuru",1,spelling
+PAIR151,Joseph Murthy,1960-04-04,1010563946,"House 53, Sample Nagar 8, Chennai",Harish Murthy,1987-04-04,1010563946,"House 53, Sample Nagar 8, Chennai",0,parent and child
+PAIR152,Joseph Khan,1963-03-15,1011102438,"House 121, Sample Nagar 8, Pune",Joseph Khan,1999-10-10,1011110357,"House 122, Sample Nagar 8, Bengaluru",0,same name
+PAIR153,Lakshmi Rao,1976-03-28,1010706488,"House 71, Sample Nagar 8, Hubballi",Lakshmi Rao,1967-11-03,1010714407,"House 72, Sample Nagar 8, Hubballi",0,same name
+PAIR154,Mohammed Reddy,1962-12-09,1009447367,"House 100, Sample Nagar 7, Chennai",Reddy Mohammed,1962-12-09,1009447367,"House 100, Sample Nagar 7, Chennai",1,name order
+PAIR155,Suresh Rao,1993-05-09,1009708694,"House 128, Sample Nagar 7, Pune",Suresh Rao,1993-05-09,1009716613,"House 128, Sample Nagar 7, Pune",1,new phone
+PAIR156,Fathima Gowda,1994-12-04,1011355846,"House 153, Sample Nagar 8, Bengaluru",Manjunath Gowda,2021-12-04,1011355846,"House 153, Sample Nagar 8, Bengaluru",0,parent and child
+PAIR157,Lakshmi Iyer,1976-06-12,1009898750,"House 149, Sample Nagar 7, Mangaluru",Meena Bhat,1993-06-23,1009906669,"House 150, Sample Nagar 7, Bengaluru",0,unrelated
+PAIR158,Ramesh Rao,1968-04-02,1009732451,"House 130, Sample Nagar 7, Chennai",Rao Ramesh,1968-04-02,1009732451,"House 130, Sample Nagar 7, Chennai",1,name order
+PAIR159,Fathima Patil,2000-07-03,1010088806,"House 173, Sample Nagar 7, Pune",Lakshmi Patil,2027-07-03,1010088806,"House 173, Sample Nagar 7, Pune",0,parent and child
+PAIR160,Sunitha Fernandes,1993-07-03,1009352339,"House 90, Sample Nagar 7, Mangaluru",Fernandes Sunitha,1993-07-03,1009352339,"House 90, Sample Nagar 7, Mangaluru",1,name order
+PAIR161,Fathima Fernandes,1997-06-17,1009882912,"House 147, Sample Nagar 7, Hubballi",Fatima Fernandes,1978-12-07,1009890831,"House 148, Sample Nagar 7, Mangaluru",0,similar name
+PAIR162,Joseph Gowda,1953-07-24,1009122688,"House 66, Sample Nagar 7, Mysuru",Josepha Gowda,1953-07-24,1009122688,"House 66, Sample Nagar 7, Mysuru",1,spelling
+PAIR163,Meena Rao,1984-06-23,1009154364,"House 69, Sample Nagar 7, Pune",Meena Rao,1984-06-23,1009154364,"H.No 69, Sample Ngr 7, Pune",1,short address
+PAIR164,Fathima Gowda,1954-10-26,1010215510,"House 9, Sample Nagar 8, Hubballi",Kavitha Shetty,1992-08-21,1010223429,"House 10, Sample Nagar 8, Bengaluru",0,unrelated
+PAIR165,Anjali Kumar,1993-01-13,1009257311,"House 80, Sample Nagar 7, Chennai",Kumar Anjali,1993-01-13,1009257311,"House 80, Sample Nagar 7, Chennai",1,name order
+PAIR166,Anjali Murthy,1953-01-14,1010326376,"House 23, Sample Nagar 8, Hubballi",Meena Murthy,1980-01-14,1010326376,"House 23, Sample Nagar 8, Hubballi",0,parent and child
+PAIR167,Manjunath Rao,1992-06-08,1009415691,"House 97, Sample Nagar 7, Hubballi",M. Rao,1992-06-08,1009415691,"House 97, Sample Nagar 7, Hubballi",1,initial
+PAIR168,Kavitha Khan,1971-11-22,1011134114,"House 125, Sample Nagar 8, Hubballi",Suresh Khan,1967-06-02,1011134114,"House 125, Sample Nagar 8, Hubballi",0,husband and wife
+PAIR169,Manjunath Gowda,1967-06-15,1010421404,"House 35, Sample Nagar 8, Mangaluru",Lakshmi Gowda,1958-11-09,1010421404,"House 35, Sample Nagar 8, Mangaluru",0,husband and wife
+PAIR170,Harish Patil,1971-03-24,1010310538,"House 21, Sample Nagar 8, Bengaluru",Harish Patil,1970-12-13,1010318457,"House 22, Sample Nagar 8, Mangaluru",0,same name
+PAIR171,Meena Kumar,1985-04-24,1010643136,"House 63, Sample Nagar 8, Hubballi",Priya Kumar,2012-04-24,1010643136,"House 63, Sample Nagar 8, Hubballi",0,parent and child
+PAIR172,Harish Khan,1960-09-19,1010278862,"House 17, Sample Nagar 8, Chennai",Haris Khan,1994-09-01,1010286781,"House 18, Sample Nagar 8, Hubballi",0,similar name
+PAIR173,Fathima Khan,1980-08-15,1010611460,"House 59, Sample Nagar 8, Chennai",Mohammed Khan,1967-11-19,1010619379,"House 60, Sample Nagar 8, Mangaluru",0,unrelated
+PAIR174,Arjun Khan,1960-08-08,1010722326,"House 73, Sample Nagar 8, Chennai",Meena Khan,1987-08-08,1010722326,"House 73, Sample Nagar 8, Chennai",0,parent and child
+PAIR175,Anjali Shetty,1953-01-11,1009471124,"House 103, Sample Nagar 7, Mangaluru",Anjali Shetty,1953-01-11,1009479043,"House 103, Sample Nagar 7, Mangaluru",1,new phone
+PAIR176,Suresh Khan,1955-01-12,1009011822,"House 54, Sample Nagar 7, Mysuru",Suresh Khan,1955-01-12,1009011822,"H.No 54, Sample Ngr 7, Mysuru",1,short address
+PAIR177,Deepa Reddy,1972-12-10,1010152158,"House 1, Sample Nagar 8, Mysuru",Deepa Reddy,2002-11-22,1010160077,"House 2, Sample Nagar 8, Mangaluru",0,same name
+PAIR178,Deepa Reddy,1950-08-26,1010468918,"House 41, Sample Nagar 8, Mysuru",Deepa Reddy,1965-01-02,1010476837,"House 42, Sample Nagar 8, Mangaluru",0,same name
+PAIR179,Meena Iyer,1957-09-02,1009867074,"House 145, Sample Nagar 7, Pune",Kavitha Iyer,2002-07-11,1009867074,"House 145, Sample Nagar 7, Pune",0,husband and wife
+PAIR180,Deepa Patil,1965-06-23,1009803722,"House 138, Sample Nagar 7, Pune",Deepa Patil,1965-06-23,1009811641,"House 138, Sample Nagar 7, Pune",1,new phone
+PAIR181,Meena Rao,1967-01-21,1010294700,"House 19, Sample Nagar 8, Chennai",Mohammed Khan,1979-11-08,1010302619,"House 20, Sample Nagar 8, Chennai",0,unrelated
+PAIR182,Meena Naik,1979-06-15,1010041292,"House 167, Sample Nagar 7, Chennai",Meenaa Naik,1967-07-22,1010049211,"House 168, Sample Nagar 7, Hubballi",0,similar name
+PAIR183,Joseph Reddy,1956-08-05,1011292494,"House 145, Sample Nagar 8, Mysuru",Deepa Reddy,1959-09-01,1011292494,"House 145, Sample Nagar 8, Mysuru",0,husband and wife
+PAIR184,Mohammed Shetty,1970-05-17,1010833192,"House 87, Sample Nagar 8, Bengaluru",Mohaammed Shetty,1987-06-06,1010841111,"House 88, Sample Nagar 8, Bengaluru",0,similar name
+PAIR185,Arjun Patil,1997-04-26,1009296906,"House 84, Sample Nagar 7, Mysuru",Arjun Patil,1997-04-26,1009296906,"H.No 84, Sample Ngr 7, Mysuru",1,short address
+PAIR186,Sunitha Khan,1963-11-21,1011229142,"House 137, Sample Nagar 8, Mysuru",Sunithaa Khan,1972-01-03,1011237061,"House 138, Sample Nagar 8, Bengaluru",0,similar name
+PAIR187,Arjun Rao,1992-11-18,1010453080,"House 39, Sample Nagar 8, Chennai",Fathima Patil,1956-01-23,1010460999,"House 40, Sample Nagar 8, Mangaluru",0,unrelated
+PAIR188,Priya Naik,1975-01-24,1010658974,"House 65, Sample Nagar 8, Mangaluru",Sunitha Naik,1961-12-05,1010658974,"House 65, Sample Nagar 8, Mangaluru",0,husband and wife
+PAIR189,Priya Iyer,1995-04-01,1009637423,"House 120, Sample Nagar 7, Pune",Iyer Priya,1995-04-01,1009637423,"House 120, Sample Nagar 7, Pune",1,name order
+PAIR190,Manjunath Bhat,1967-07-07,1010928220,"House 99, Sample Nagar 8, Mysuru",Sunitha Bhat,1985-06-25,1010936139,"House 100, Sample Nagar 8, Mangaluru",0,unrelated
+PAIR191,Sunitha Gowda,1976-12-19,1011197466,"House 133, Sample Nagar 8, Chennai",Lakshmi Gowda,2003-12-19,1011197466,"House 133, Sample Nagar 8, Chennai",0,parent and child
+PAIR192,Ramesh Kumar,1961-11-09,1010199672,"House 7, Sample Nagar 8, Hubballi",Rames Kumar,2002-02-15,1010207591,"House 8, Sample Nagar 8, Chennai",0,similar name
+PAIR193,Lakshmi Murthy,1987-06-18,1008932632,"House 46, Sample Nagar 7, Mangaluru",Laakshmi Murthy,1987-06-18,1008932632,"House 46, Sample Nagar 7, Mangaluru",1,spelling
+PAIR194,Suresh Naik,1956-03-06,1009209797,"House 75, Sample Nagar 7, Bengaluru",Naik Suresh,1956-03-06,1009209797,"House 75, Sample Nagar 7, Bengaluru",1,name order
+PAIR195,Anjali Rao,1980-07-14,1010500594,"House 45, Sample Nagar 8, Mangaluru",Kavitha Rao,1953-04-12,1010500594,"House 45, Sample Nagar 8, Mangaluru",0,husband and wife
+PAIR196,Joseph Khan,1964-12-26,1009930426,"House 153, Sample Nagar 7, Pune",Mohammed Khan,1991-12-26,1009930426,"House 153, Sample Nagar 7, Pune",0,parent and child
+PAIR197,Joseph Fernandes,1981-04-21,1009455286,"House 101, Sample Nagar 7, Mysuru",Josepha Fernandes,1981-04-21,1009455286,"House 101, Sample Nagar 7, Mysuru",1,spelling
+PAIR198,Priya Kumar,1992-03-05,1009035579,"House 57, Sample Nagar 7, Mangaluru",P. Kumar,1992-03-05,1009035579,"House 57, Sample Nagar 7, Mangaluru",1,initial
+PAIR199,Joseph Patil,1950-09-05,1009977940,"House 159, Sample Nagar 7, Pune",Mohammed Shetty,1986-06-04,1009985859,"House 160, Sample Nagar 7, Bengaluru",0,unrelated
+PAIR200,Venkatesh Bhat,1988-04-07,1009312744,"House 86, Sample Nagar 7, Mangaluru",Venkaatesh Bhat,1988-04-07,1009312744,"House 86, Sample Nagar 7, Mangaluru",1,spelling

@@ -1,0 +1,1144 @@
+claim_id,scenario,is_fraud,group
+DM00001,ordinary,0,
+DM00002,honest: family,0,FAMILY05
+DM00003,honest: family,0,FAMILY39
+DM00004,honest: staff witness,0,STAFF
+DM00005,ordinary,0,
+DM00006,honest: family,0,FAMILY22
+DM00007,ordinary,0,
+DM00008,fraud: hidden chain,1,CHAIN1
+DM00009,ordinary,0,
+DM00010,honest: family,0,FAMILY41
+DM00011,honest: family,0,FAMILY16
+DM00012,honest: staff witness,0,STAFF
+DM00013,ordinary,0,
+DM00014,ordinary,0,
+DM00015,ordinary,0,
+DM00016,fraud: inflated bill,1,
+DM00017,ordinary,0,
+DM00018,ordinary,0,
+DM00019,ordinary,0,
+DM00020,ordinary,0,
+DM00021,ordinary,0,
+DM00022,ordinary,0,
+DM00023,ordinary,0,
+DM00024,ordinary,0,
+DM00025,ordinary,0,
+DM00026,ordinary,0,
+DM00027,ordinary,0,
+DM00028,ordinary,0,
+DM00029,honest: staff witness,0,STAFF
+DM00030,ordinary,0,
+DM00031,ordinary,0,
+DM00032,honest: family,0,FAMILY28
+DM00033,ordinary,0,
+DM00034,ordinary,0,
+DM00035,ordinary,0,
+DM00036,honest: family,0,FAMILY44
+DM00037,fraud: shared bank account,1,BANK1
+DM00038,ordinary,0,
+DM00039,ordinary,0,
+DM00040,honest: family,0,FAMILY30
+DM00041,ordinary,0,
+DM00042,ordinary,0,
+DM00043,ordinary,0,
+DM00044,ordinary,0,
+DM00045,ordinary,0,
+DM00046,fraud: hidden chain,1,CHAIN1
+DM00047,fraud: hidden chain,1,CHAIN2
+DM00048,ordinary,0,
+DM00049,ordinary,0,
+DM00050,ordinary,0,
+DM00051,ordinary,0,
+DM00052,ordinary,0,
+DM00053,ordinary,0,
+DM00054,honest: family,0,FAMILY02
+DM00055,ordinary,0,
+DM00056,ordinary,0,
+DM00057,honest: family,0,FAMILY39
+DM00058,ordinary,0,
+DM00059,fraud: inflated bill,1,
+DM00060,ordinary,0,
+DM00061,honest: regular patient,0,DIALYSIS5
+DM00062,ordinary,0,
+DM00063,ordinary,0,
+DM00064,ordinary,0,
+DM00065,honest: family,0,FAMILY35
+DM00066,ordinary,0,
+DM00067,ordinary,0,
+DM00068,ordinary,0,
+DM00069,ordinary,0,
+DM00070,ordinary,0,
+DM00071,ordinary,0,
+DM00072,honest: regular patient,0,DIALYSIS3
+DM00073,ordinary,0,
+DM00074,honest: staff witness,0,STAFF
+DM00075,fraud: duplicate bill,1,COPY5
+DM00076,honest: original of a copied bill,0,COPY5
+DM00077,ordinary,0,
+DM00078,fraud: shared phone and agent,1,PHONE1
+DM00079,ordinary,0,
+DM00080,ordinary,0,
+DM00081,fraud: doctor and witness pair,1,PAIR2
+DM00082,ordinary,0,
+DM00083,ordinary,0,
+DM00084,fraud: treatment does not fit,1,
+DM00085,ordinary,0,
+DM00086,ordinary,0,
+DM00087,ordinary,0,
+DM00088,ordinary,0,
+DM00089,ordinary,0,
+DM00090,ordinary,0,
+DM00091,honest: regular patient,0,DIALYSIS2
+DM00092,ordinary,0,
+DM00093,ordinary,0,
+DM00094,ordinary,0,
+DM00095,ordinary,0,
+DM00096,ordinary,0,
+DM00097,ordinary,0,
+DM00098,fraud: doctor and witness pair,1,PAIR2
+DM00099,fraud: treatment does not fit,1,
+DM00100,honest: family,0,FAMILY19
+DM00101,ordinary,0,
+DM00102,ordinary,0,
+DM00103,honest: family,0,FAMILY11
+DM00104,ordinary,0,
+DM00105,ordinary,0,
+DM00106,ordinary,0,
+DM00107,ordinary,0,
+DM00108,ordinary,0,
+DM00109,ordinary,0,
+DM00110,honest: family,0,FAMILY10
+DM00111,ordinary,0,
+DM00112,honest: family,0,FAMILY08
+DM00113,ordinary,0,
+DM00114,honest: family,0,FAMILY08
+DM00115,honest: family,0,FAMILY30
+DM00116,ordinary,0,
+DM00117,honest: regular patient,0,DIALYSIS1
+DM00118,ordinary,0,
+DM00119,ordinary,0,
+DM00120,honest: regular patient,0,DIALYSIS4
+DM00121,ordinary,0,
+DM00122,ordinary,0,
+DM00123,fraud: shared phone and agent,1,PHONE2
+DM00124,ordinary,0,
+DM00125,fraud: doctor and witness pair,1,PAIR1
+DM00126,ordinary,0,
+DM00127,ordinary,0,
+DM00128,ordinary,0,
+DM00129,ordinary,0,
+DM00130,ordinary,0,
+DM00131,fraud: shared bank account,1,BANK2
+DM00132,ordinary,0,
+DM00133,ordinary,0,
+DM00134,fraud: inflated bill,1,
+DM00135,fraud: two hospitals at once,1,DOUBLE4
+DM00136,ordinary,0,
+DM00137,fraud: hidden chain,1,CHAIN1
+DM00138,honest: real half of a double stay,0,DOUBLE4
+DM00139,ordinary,0,
+DM00140,ordinary,0,
+DM00141,ordinary,0,
+DM00142,ordinary,0,
+DM00143,ordinary,0,
+DM00144,honest: staff witness,0,STAFF
+DM00145,ordinary,0,
+DM00146,honest: staff witness,0,STAFF
+DM00147,ordinary,0,
+DM00148,honest: family,0,FAMILY32
+DM00149,ordinary,0,
+DM00150,ordinary,0,
+DM00151,fraud: doctor and witness pair,1,PAIR1
+DM00152,ordinary,0,
+DM00153,ordinary,0,
+DM00154,honest: regular patient,0,DIALYSIS5
+DM00155,ordinary,0,
+DM00156,ordinary,0,
+DM00157,ordinary,0,
+DM00158,honest: regular patient,0,DIALYSIS3
+DM00159,honest: staff witness,0,STAFF
+DM00160,honest: staff witness,0,STAFF
+DM00161,ordinary,0,
+DM00162,fraud: shared phone and agent,1,PHONE2
+DM00163,fraud: shared phone and agent,1,PHONE1
+DM00164,ordinary,0,
+DM00165,ordinary,0,
+DM00166,ordinary,0,
+DM00167,ordinary,0,
+DM00168,fraud: two hospitals at once,1,DOUBLE3
+DM00169,honest: real half of a double stay,0,DOUBLE3
+DM00170,ordinary,0,
+DM00171,ordinary,0,
+DM00172,honest: regular patient,0,DIALYSIS6
+DM00173,ordinary,0,
+DM00174,ordinary,0,
+DM00175,honest: family,0,FAMILY36
+DM00176,ordinary,0,
+DM00177,honest: regular patient,0,DIALYSIS2
+DM00178,ordinary,0,
+DM00179,fraud: treatment does not fit,1,
+DM00180,ordinary,0,
+DM00181,ordinary,0,
+DM00182,ordinary,0,
+DM00183,ordinary,0,
+DM00184,ordinary,0,
+DM00185,ordinary,0,
+DM00186,honest: family,0,FAMILY27
+DM00187,fraud: doctor and witness pair,1,PAIR1
+DM00188,ordinary,0,
+DM00189,ordinary,0,
+DM00190,ordinary,0,
+DM00191,honest: family,0,FAMILY24
+DM00192,fraud: shared bank account,1,BANK3
+DM00193,ordinary,0,
+DM00194,honest: family,0,FAMILY01
+DM00195,honest: staff witness,0,STAFF
+DM00196,ordinary,0,
+DM00197,ordinary,0,
+DM00198,ordinary,0,
+DM00199,honest: family,0,FAMILY20
+DM00200,honest: regular patient,0,DIALYSIS1
+DM00201,honest: family,0,FAMILY28
+DM00202,honest: regular patient,0,DIALYSIS4
+DM00203,ordinary,0,
+DM00204,ordinary,0,
+DM00205,ordinary,0,
+DM00206,honest: costly treatment,0,
+DM00207,fraud: shared bank account,1,BANK1
+DM00208,honest: early accident,0,
+DM00209,ordinary,0,
+DM00210,ordinary,0,
+DM00211,ordinary,0,
+DM00212,honest: family,0,FAMILY17
+DM00213,honest: family,0,FAMILY03
+DM00214,ordinary,0,
+DM00215,ordinary,0,
+DM00216,ordinary,0,
+DM00217,honest: family,0,FAMILY40
+DM00218,ordinary,0,
+DM00219,ordinary,0,
+DM00220,ordinary,0,
+DM00221,ordinary,0,
+DM00222,honest: family,0,FAMILY25
+DM00223,ordinary,0,
+DM00224,honest: family,0,FAMILY40
+DM00225,ordinary,0,
+DM00226,ordinary,0,
+DM00227,honest: staff witness,0,STAFF
+DM00228,fraud: shared bank account,1,BANK1
+DM00229,ordinary,0,
+DM00230,ordinary,0,
+DM00231,honest: family,0,FAMILY22
+DM00232,honest: regular patient,0,DIALYSIS5
+DM00233,ordinary,0,
+DM00234,ordinary,0,
+DM00235,ordinary,0,
+DM00236,ordinary,0,
+DM00237,fraud: early claims by one agent,1,EARLY1
+DM00238,ordinary,0,
+DM00239,ordinary,0,
+DM00240,ordinary,0,
+DM00241,ordinary,0,
+DM00242,ordinary,0,
+DM00243,honest: regular patient,0,DIALYSIS3
+DM00244,ordinary,0,
+DM00245,ordinary,0,
+DM00246,honest: staff witness,0,STAFF
+DM00247,ordinary,0,
+DM00248,ordinary,0,
+DM00249,ordinary,0,
+DM00250,ordinary,0,
+DM00251,ordinary,0,
+DM00252,honest: family,0,FAMILY26
+DM00253,honest: family,0,FAMILY25
+DM00254,ordinary,0,
+DM00255,ordinary,0,
+DM00256,ordinary,0,
+DM00257,ordinary,0,
+DM00258,ordinary,0,
+DM00259,honest: regular patient,0,DIALYSIS6
+DM00260,ordinary,0,
+DM00261,fraud: shared bank account,1,BANK3
+DM00262,ordinary,0,
+DM00263,ordinary,0,
+DM00264,ordinary,0,
+DM00265,honest: family,0,FAMILY41
+DM00266,ordinary,0,
+DM00267,honest: family,0,FAMILY43
+DM00268,fraud: inflated bill,1,
+DM00269,ordinary,0,
+DM00270,honest: regular patient,0,DIALYSIS2
+DM00271,ordinary,0,
+DM00272,ordinary,0,
+DM00273,ordinary,0,
+DM00274,ordinary,0,
+DM00275,honest: family,0,FAMILY21
+DM00276,honest: staff witness,0,STAFF
+DM00277,fraud: doctor and witness pair,1,PAIR2
+DM00278,ordinary,0,
+DM00279,honest: family,0,FAMILY15
+DM00280,honest: family,0,FAMILY21
+DM00281,honest: staff witness,0,STAFF
+DM00282,ordinary,0,
+DM00283,ordinary,0,
+DM00284,ordinary,0,
+DM00285,ordinary,0,
+DM00286,ordinary,0,
+DM00287,honest: family,0,FAMILY24
+DM00288,honest: regular patient,0,DIALYSIS1
+DM00289,ordinary,0,
+DM00290,honest: family,0,FAMILY45
+DM00291,ordinary,0,
+DM00292,ordinary,0,
+DM00293,honest: regular patient,0,DIALYSIS4
+DM00294,ordinary,0,
+DM00295,ordinary,0,
+DM00296,ordinary,0,
+DM00297,ordinary,0,
+DM00298,ordinary,0,
+DM00299,ordinary,0,
+DM00300,ordinary,0,
+DM00301,fraud: early claims by one agent,1,EARLY1
+DM00302,fraud: shared bank account,1,BANK2
+DM00303,fraud: early claims by one agent,1,EARLY1
+DM00304,ordinary,0,
+DM00305,honest: family,0,FAMILY29
+DM00306,ordinary,0,
+DM00307,honest: staff witness,0,STAFF
+DM00308,ordinary,0,
+DM00309,ordinary,0,
+DM00310,ordinary,0,
+DM00311,ordinary,0,
+DM00312,honest: costly treatment,0,
+DM00313,ordinary,0,
+DM00314,honest: family,0,FAMILY06
+DM00315,ordinary,0,
+DM00316,honest: regular patient,0,DIALYSIS5
+DM00317,ordinary,0,
+DM00318,honest: family,0,FAMILY07
+DM00319,ordinary,0,
+DM00320,ordinary,0,
+DM00321,ordinary,0,
+DM00322,ordinary,0,
+DM00323,ordinary,0,
+DM00324,honest: real half of a double stay,0,DOUBLE2
+DM00325,honest: costly treatment,0,
+DM00326,ordinary,0,
+DM00327,ordinary,0,
+DM00328,honest: regular patient,0,DIALYSIS3
+DM00329,fraud: two hospitals at once,1,DOUBLE2
+DM00330,ordinary,0,
+DM00331,ordinary,0,
+DM00332,honest: staff witness,0,STAFF
+DM00333,ordinary,0,
+DM00334,ordinary,0,
+DM00335,ordinary,0,
+DM00336,fraud: early claims by one agent,1,EARLY1
+DM00337,ordinary,0,
+DM00338,ordinary,0,
+DM00339,honest: family,0,FAMILY26
+DM00340,ordinary,0,
+DM00341,ordinary,0,
+DM00342,honest: regular patient,0,DIALYSIS6
+DM00343,ordinary,0,
+DM00344,ordinary,0,
+DM00345,ordinary,0,
+DM00346,fraud: doctor and witness pair,1,PAIR2
+DM00347,honest: family,0,FAMILY19
+DM00348,ordinary,0,
+DM00349,honest: family,0,FAMILY01
+DM00350,honest: staff witness,0,STAFF
+DM00351,ordinary,0,
+DM00352,ordinary,0,
+DM00353,ordinary,0,
+DM00354,ordinary,0,
+DM00355,honest: regular patient,0,DIALYSIS2
+DM00356,honest: family,0,FAMILY15
+DM00357,ordinary,0,
+DM00358,fraud: inflated bill,1,
+DM00359,ordinary,0,
+DM00360,ordinary,0,
+DM00361,ordinary,0,
+DM00362,ordinary,0,
+DM00363,ordinary,0,
+DM00364,ordinary,0,
+DM00365,ordinary,0,
+DM00366,ordinary,0,
+DM00367,ordinary,0,
+DM00368,fraud: hidden chain,1,CHAIN1
+DM00369,honest: family,0,FAMILY08
+DM00370,honest: regular patient,0,DIALYSIS1
+DM00371,fraud: treatment does not fit,1,
+DM00372,ordinary,0,
+DM00373,ordinary,0,
+DM00374,ordinary,0,
+DM00375,ordinary,0,
+DM00376,ordinary,0,
+DM00377,honest: regular patient,0,DIALYSIS4
+DM00378,honest: family,0,FAMILY01
+DM00379,ordinary,0,
+DM00380,ordinary,0,
+DM00381,ordinary,0,
+DM00382,ordinary,0,
+DM00383,ordinary,0,
+DM00384,ordinary,0,
+DM00385,honest: early accident,0,
+DM00386,ordinary,0,
+DM00387,ordinary,0,
+DM00388,ordinary,0,
+DM00389,ordinary,0,
+DM00390,fraud: shared bank account,1,BANK1
+DM00391,ordinary,0,
+DM00392,fraud: doctor and witness pair,1,PAIR2
+DM00393,ordinary,0,
+DM00394,ordinary,0,
+DM00395,ordinary,0,
+DM00396,ordinary,0,
+DM00397,ordinary,0,
+DM00398,ordinary,0,
+DM00399,ordinary,0,
+DM00400,fraud: early claims by one agent,1,EARLY1
+DM00401,ordinary,0,
+DM00402,fraud: shared bank account,1,BANK2
+DM00403,fraud: hidden chain,1,CHAIN2
+DM00404,ordinary,0,
+DM00405,ordinary,0,
+DM00406,ordinary,0,
+DM00407,honest: family,0,FAMILY45
+DM00408,ordinary,0,
+DM00409,ordinary,0,
+DM00410,ordinary,0,
+DM00411,ordinary,0,
+DM00412,honest: family,0,FAMILY43
+DM00413,honest: family,0,FAMILY44
+DM00414,ordinary,0,
+DM00415,honest: regular patient,0,DIALYSIS5
+DM00416,ordinary,0,
+DM00417,ordinary,0,
+DM00418,honest: staff witness,0,STAFF
+DM00419,ordinary,0,
+DM00420,honest: family,0,FAMILY34
+DM00421,ordinary,0,
+DM00422,ordinary,0,
+DM00423,ordinary,0,
+DM00424,honest: regular patient,0,DIALYSIS3
+DM00425,ordinary,0,
+DM00426,ordinary,0,
+DM00427,ordinary,0,
+DM00428,ordinary,0,
+DM00429,ordinary,0,
+DM00430,ordinary,0,
+DM00431,honest: staff witness,0,STAFF
+DM00432,ordinary,0,
+DM00433,honest: family,0,FAMILY35
+DM00434,ordinary,0,
+DM00435,fraud: shared phone and agent,1,PHONE1
+DM00436,ordinary,0,
+DM00437,honest: regular patient,0,DIALYSIS6
+DM00438,ordinary,0,
+DM00439,ordinary,0,
+DM00440,honest: bus accident,0,BUS
+DM00441,honest: regular patient,0,DIALYSIS2
+DM00442,ordinary,0,
+DM00443,honest: bus accident,0,BUS
+DM00444,ordinary,0,
+DM00445,honest: bus accident,0,BUS
+DM00446,honest: bus accident,0,BUS
+DM00447,ordinary,0,
+DM00448,honest: bus accident,0,BUS
+DM00449,honest: bus accident,0,BUS
+DM00450,ordinary,0,
+DM00451,ordinary,0,
+DM00452,ordinary,0,
+DM00453,honest: bus accident,0,BUS
+DM00454,honest: bus accident,0,BUS
+DM00455,ordinary,0,
+DM00456,ordinary,0,
+DM00457,ordinary,0,
+DM00458,ordinary,0,
+DM00459,ordinary,0,
+DM00460,honest: family,0,FAMILY13
+DM00461,ordinary,0,
+DM00462,ordinary,0,
+DM00463,honest: family,0,FAMILY37
+DM00464,honest: family,0,FAMILY09
+DM00465,ordinary,0,
+DM00466,ordinary,0,
+DM00467,ordinary,0,
+DM00468,fraud: early claims by one agent,1,EARLY1
+DM00469,fraud: two hospitals at once,1,DOUBLE1
+DM00470,ordinary,0,
+DM00471,ordinary,0,
+DM00472,honest: real half of a double stay,0,DOUBLE1
+DM00473,ordinary,0,
+DM00474,ordinary,0,
+DM00475,ordinary,0,
+DM00476,ordinary,0,
+DM00477,honest: family,0,FAMILY38
+DM00478,ordinary,0,
+DM00479,fraud: doctor and witness pair,1,PAIR1
+DM00480,ordinary,0,
+DM00481,fraud: early claims by one agent,1,EARLY1
+DM00482,ordinary,0,
+DM00483,honest: regular patient,0,DIALYSIS1
+DM00484,ordinary,0,
+DM00485,honest: regular patient,0,DIALYSIS4
+DM00486,ordinary,0,
+DM00487,honest: family,0,FAMILY33
+DM00488,honest: family,0,FAMILY30
+DM00489,ordinary,0,
+DM00490,ordinary,0,
+DM00491,ordinary,0,
+DM00492,fraud: shared phone and agent,1,PHONE1
+DM00493,ordinary,0,
+DM00494,ordinary,0,
+DM00495,honest: family,0,FAMILY09
+DM00496,ordinary,0,
+DM00497,ordinary,0,
+DM00498,honest: family,0,FAMILY18
+DM00499,ordinary,0,
+DM00500,ordinary,0,
+DM00501,ordinary,0,
+DM00502,ordinary,0,
+DM00503,honest: early accident,0,
+DM00504,honest: staff witness,0,STAFF
+DM00505,ordinary,0,
+DM00506,ordinary,0,
+DM00507,ordinary,0,
+DM00508,ordinary,0,
+DM00509,ordinary,0,
+DM00510,ordinary,0,
+DM00511,ordinary,0,
+DM00512,ordinary,0,
+DM00513,fraud: doctor and witness pair,1,PAIR1
+DM00514,honest: costly treatment,0,
+DM00515,honest: regular patient,0,DIALYSIS5
+DM00516,ordinary,0,
+DM00517,ordinary,0,
+DM00518,honest: costly treatment,0,
+DM00519,ordinary,0,
+DM00520,ordinary,0,
+DM00521,honest: staff witness,0,STAFF
+DM00522,ordinary,0,
+DM00523,honest: early accident,0,
+DM00524,ordinary,0,
+DM00525,ordinary,0,
+DM00526,ordinary,0,
+DM00527,honest: regular patient,0,DIALYSIS3
+DM00528,ordinary,0,
+DM00529,honest: family,0,FAMILY37
+DM00530,fraud: doctor and witness pair,1,PAIR1
+DM00531,ordinary,0,
+DM00532,ordinary,0,
+DM00533,ordinary,0,
+DM00534,ordinary,0,
+DM00535,ordinary,0,
+DM00536,ordinary,0,
+DM00537,honest: regular patient,0,DIALYSIS6
+DM00538,ordinary,0,
+DM00539,ordinary,0,
+DM00540,ordinary,0,
+DM00541,honest: staff witness,0,STAFF
+DM00542,ordinary,0,
+DM00543,ordinary,0,
+DM00544,fraud: hidden chain,1,CHAIN2
+DM00545,honest: regular patient,0,DIALYSIS2
+DM00546,ordinary,0,
+DM00547,honest: staff witness,0,STAFF
+DM00548,fraud: early claims by one agent,1,EARLY1
+DM00549,ordinary,0,
+DM00550,ordinary,0,
+DM00551,honest: family,0,FAMILY31
+DM00552,honest: family,0,FAMILY41
+DM00553,honest: family,0,FAMILY06
+DM00554,ordinary,0,
+DM00555,honest: family,0,FAMILY42
+DM00556,ordinary,0,
+DM00557,ordinary,0,
+DM00558,ordinary,0,
+DM00559,ordinary,0,
+DM00560,ordinary,0,
+DM00561,ordinary,0,
+DM00562,honest: staff witness,0,STAFF
+DM00563,ordinary,0,
+DM00564,ordinary,0,
+DM00565,ordinary,0,
+DM00566,ordinary,0,
+DM00567,ordinary,0,
+DM00568,honest: regular patient,0,DIALYSIS1
+DM00569,honest: regular patient,0,DIALYSIS4
+DM00570,ordinary,0,
+DM00571,ordinary,0,
+DM00572,ordinary,0,
+DM00573,ordinary,0,
+DM00574,ordinary,0,
+DM00575,ordinary,0,
+DM00576,ordinary,0,
+DM00577,ordinary,0,
+DM00578,honest: costly treatment,0,
+DM00579,ordinary,0,
+DM00580,ordinary,0,
+DM00581,ordinary,0,
+DM00582,ordinary,0,
+DM00583,ordinary,0,
+DM00584,ordinary,0,
+DM00585,ordinary,0,
+DM00586,honest: family,0,FAMILY20
+DM00587,ordinary,0,
+DM00588,fraud: hidden chain,1,CHAIN1
+DM00589,ordinary,0,
+DM00590,honest: family,0,FAMILY30
+DM00591,ordinary,0,
+DM00592,ordinary,0,
+DM00593,fraud: shared bank account,1,BANK3
+DM00594,ordinary,0,
+DM00595,ordinary,0,
+DM00596,ordinary,0,
+DM00597,ordinary,0,
+DM00598,fraud: shared phone and agent,1,PHONE2
+DM00599,ordinary,0,
+DM00600,honest: regular patient,0,DIALYSIS5
+DM00601,ordinary,0,
+DM00602,ordinary,0,
+DM00603,ordinary,0,
+DM00604,ordinary,0,
+DM00605,ordinary,0,
+DM00606,ordinary,0,
+DM00607,ordinary,0,
+DM00608,fraud: shared bank account,1,BANK2
+DM00609,honest: regular patient,0,DIALYSIS3
+DM00610,ordinary,0,
+DM00611,ordinary,0,
+DM00612,honest: family,0,FAMILY21
+DM00613,ordinary,0,
+DM00614,honest: regular patient,0,DIALYSIS6
+DM00615,ordinary,0,
+DM00616,fraud: shared phone and agent,1,PHONE2
+DM00617,ordinary,0,
+DM00618,ordinary,0,
+DM00619,honest: early accident,0,
+DM00620,ordinary,0,
+DM00621,ordinary,0,
+DM00622,honest: staff witness,0,STAFF
+DM00623,ordinary,0,
+DM00624,honest: family,0,FAMILY16
+DM00625,honest: regular patient,0,DIALYSIS2
+DM00626,ordinary,0,
+DM00627,fraud: shared bank account,1,BANK1
+DM00628,ordinary,0,
+DM00629,ordinary,0,
+DM00630,ordinary,0,
+DM00631,ordinary,0,
+DM00632,ordinary,0,
+DM00633,ordinary,0,
+DM00634,ordinary,0,
+DM00635,honest: family,0,FAMILY29
+DM00636,ordinary,0,
+DM00637,ordinary,0,
+DM00638,ordinary,0,
+DM00639,ordinary,0,
+DM00640,honest: family,0,FAMILY31
+DM00641,fraud: sudden rush at a clinic,1,RUSH1
+DM00642,ordinary,0,
+DM00643,ordinary,0,
+DM00644,ordinary,0,
+DM00645,fraud: hidden chain,1,CHAIN1
+DM00646,ordinary,0,
+DM00647,honest: regular patient,0,DIALYSIS1
+DM00648,ordinary,0,
+DM00649,ordinary,0,
+DM00650,honest: staff witness,0,STAFF
+DM00651,fraud: sudden rush at a clinic,1,RUSH1
+DM00652,ordinary,0,
+DM00653,fraud: inflated bill,1,
+DM00654,ordinary,0,
+DM00655,honest: staff witness,0,STAFF
+DM00656,honest: regular patient,0,DIALYSIS4
+DM00657,ordinary,0,
+DM00658,ordinary,0,
+DM00659,ordinary,0,
+DM00660,fraud: sudden rush at a clinic,1,RUSH1
+DM00661,ordinary,0,
+DM00662,fraud: treatment does not fit,1,
+DM00663,ordinary,0,
+DM00664,honest: family,0,FAMILY29
+DM00665,ordinary,0,
+DM00666,ordinary,0,
+DM00667,fraud: hidden chain,1,CHAIN2
+DM00668,ordinary,0,
+DM00669,honest: staff witness,0,STAFF
+DM00670,ordinary,0,
+DM00671,honest: staff witness,0,STAFF
+DM00672,ordinary,0,
+DM00673,ordinary,0,
+DM00674,ordinary,0,
+DM00675,fraud: sudden rush at a clinic,1,RUSH1
+DM00676,ordinary,0,
+DM00677,ordinary,0,
+DM00678,ordinary,0,
+DM00679,ordinary,0,
+DM00680,ordinary,0,
+DM00681,honest: family,0,FAMILY22
+DM00682,ordinary,0,
+DM00683,ordinary,0,
+DM00684,ordinary,0,
+DM00685,ordinary,0,
+DM00686,fraud: sudden rush at a clinic,1,RUSH1
+DM00687,honest: family,0,FAMILY05
+DM00688,ordinary,0,
+DM00689,honest: family,0,FAMILY31
+DM00690,ordinary,0,
+DM00691,fraud: duplicate bill,1,COPY4
+DM00692,honest: original of a copied bill,0,COPY4
+DM00693,ordinary,0,
+DM00694,ordinary,0,
+DM00695,fraud: sudden rush at a clinic,1,RUSH1
+DM00696,honest: family,0,FAMILY42
+DM00697,ordinary,0,
+DM00698,ordinary,0,
+DM00699,honest: regular patient,0,DIALYSIS5
+DM00700,ordinary,0,
+DM00701,ordinary,0,
+DM00702,ordinary,0,
+DM00703,fraud: treatment does not fit,1,
+DM00704,ordinary,0,
+DM00705,ordinary,0,
+DM00706,ordinary,0,
+DM00707,ordinary,0,
+DM00708,honest: regular patient,0,DIALYSIS3
+DM00709,fraud: sudden rush at a clinic,1,RUSH1
+DM00710,fraud: sudden rush at a clinic,1,RUSH1
+DM00711,fraud: sudden rush at a clinic,1,RUSH1
+DM00712,honest: family,0,FAMILY19
+DM00713,honest: family,0,FAMILY07
+DM00714,ordinary,0,
+DM00715,ordinary,0,
+DM00716,ordinary,0,
+DM00717,ordinary,0,
+DM00718,ordinary,0,
+DM00719,honest: family,0,FAMILY27
+DM00720,honest: family,0,FAMILY32
+DM00721,honest: family,0,FAMILY18
+DM00722,honest: family,0,FAMILY04
+DM00723,honest: family,0,FAMILY18
+DM00724,ordinary,0,
+DM00725,honest: regular patient,0,DIALYSIS6
+DM00726,honest: family,0,FAMILY03
+DM00727,ordinary,0,
+DM00728,ordinary,0,
+DM00729,ordinary,0,
+DM00730,ordinary,0,
+DM00731,ordinary,0,
+DM00732,ordinary,0,
+DM00733,honest: family,0,FAMILY10
+DM00734,ordinary,0,
+DM00735,ordinary,0,
+DM00736,honest: staff witness,0,STAFF
+DM00737,honest: regular patient,0,DIALYSIS2
+DM00738,ordinary,0,
+DM00739,ordinary,0,
+DM00740,honest: early accident,0,
+DM00741,ordinary,0,
+DM00742,ordinary,0,
+DM00743,ordinary,0,
+DM00744,honest: staff witness,0,STAFF
+DM00745,ordinary,0,
+DM00746,ordinary,0,
+DM00747,ordinary,0,
+DM00748,ordinary,0,
+DM00749,ordinary,0,
+DM00750,fraud: doctor and witness pair,1,PAIR2
+DM00751,ordinary,0,
+DM00752,ordinary,0,
+DM00753,ordinary,0,
+DM00754,ordinary,0,
+DM00755,ordinary,0,
+DM00756,ordinary,0,
+DM00757,honest: staff witness,0,STAFF
+DM00758,ordinary,0,
+DM00759,ordinary,0,
+DM00760,honest: regular patient,0,DIALYSIS1
+DM00761,ordinary,0,
+DM00762,honest: staff witness,0,STAFF
+DM00763,ordinary,0,
+DM00764,honest: family,0,FAMILY35
+DM00765,honest: regular patient,0,DIALYSIS4
+DM00766,honest: family,0,FAMILY04
+DM00767,honest: family,0,FAMILY19
+DM00768,ordinary,0,
+DM00769,ordinary,0,
+DM00770,ordinary,0,
+DM00771,ordinary,0,
+DM00772,honest: family,0,FAMILY32
+DM00773,ordinary,0,
+DM00774,ordinary,0,
+DM00775,ordinary,0,
+DM00776,ordinary,0,
+DM00777,ordinary,0,
+DM00778,ordinary,0,
+DM00779,ordinary,0,
+DM00780,honest: family,0,FAMILY33
+DM00781,ordinary,0,
+DM00782,honest: family,0,FAMILY42
+DM00783,ordinary,0,
+DM00784,ordinary,0,
+DM00785,ordinary,0,
+DM00786,ordinary,0,
+DM00787,fraud: shared bank account,1,BANK1
+DM00788,honest: family,0,FAMILY14
+DM00789,ordinary,0,
+DM00790,fraud: shared bank account,1,BANK2
+DM00791,ordinary,0,
+DM00792,ordinary,0,
+DM00793,ordinary,0,
+DM00794,ordinary,0,
+DM00795,ordinary,0,
+DM00796,ordinary,0,
+DM00797,ordinary,0,
+DM00798,ordinary,0,
+DM00799,ordinary,0,
+DM00800,honest: staff witness,0,STAFF
+DM00801,honest: regular patient,0,DIALYSIS5
+DM00802,fraud: shared bank account,1,BANK2
+DM00803,ordinary,0,
+DM00804,ordinary,0,
+DM00805,ordinary,0,
+DM00806,honest: family,0,FAMILY12
+DM00807,ordinary,0,
+DM00808,ordinary,0,
+DM00809,ordinary,0,
+DM00810,honest: regular patient,0,DIALYSIS3
+DM00811,ordinary,0,
+DM00812,honest: staff witness,0,STAFF
+DM00813,ordinary,0,
+DM00814,honest: staff witness,0,STAFF
+DM00815,ordinary,0,
+DM00816,ordinary,0,
+DM00817,ordinary,0,
+DM00818,honest: family,0,FAMILY13
+DM00819,ordinary,0,
+DM00820,ordinary,0,
+DM00821,ordinary,0,
+DM00822,honest: early accident,0,
+DM00823,ordinary,0,
+DM00824,ordinary,0,
+DM00825,honest: regular patient,0,DIALYSIS6
+DM00826,ordinary,0,
+DM00827,honest: early accident,0,
+DM00828,ordinary,0,
+DM00829,ordinary,0,
+DM00830,ordinary,0,
+DM00831,honest: family,0,FAMILY06
+DM00832,honest: staff witness,0,STAFF
+DM00833,fraud: early claims by one agent,1,EARLY1
+DM00834,ordinary,0,
+DM00835,fraud: shared bank account,1,BANK3
+DM00836,honest: regular patient,0,DIALYSIS2
+DM00837,ordinary,0,
+DM00838,ordinary,0,
+DM00839,ordinary,0,
+DM00840,ordinary,0,
+DM00841,ordinary,0,
+DM00842,ordinary,0,
+DM00843,ordinary,0,
+DM00844,fraud: shared bank account,1,BANK1
+DM00845,ordinary,0,
+DM00846,ordinary,0,
+DM00847,honest: family,0,FAMILY42
+DM00848,ordinary,0,
+DM00849,ordinary,0,
+DM00850,ordinary,0,
+DM00851,fraud: doctor and witness pair,1,PAIR1
+DM00852,ordinary,0,
+DM00853,ordinary,0,
+DM00854,honest: staff witness,0,STAFF
+DM00855,ordinary,0,
+DM00856,honest: family,0,FAMILY32
+DM00857,honest: regular patient,0,DIALYSIS1
+DM00858,ordinary,0,
+DM00859,honest: family,0,FAMILY09
+DM00860,honest: original of a copied bill,0,COPY2
+DM00861,honest: regular patient,0,DIALYSIS4
+DM00862,fraud: duplicate bill,1,COPY2
+DM00863,ordinary,0,
+DM00864,honest: costly treatment,0,
+DM00865,ordinary,0,
+DM00866,ordinary,0,
+DM00867,ordinary,0,
+DM00868,ordinary,0,
+DM00869,ordinary,0,
+DM00870,ordinary,0,
+DM00871,ordinary,0,
+DM00872,honest: family,0,FAMILY34
+DM00873,ordinary,0,
+DM00874,ordinary,0,
+DM00875,ordinary,0,
+DM00876,ordinary,0,
+DM00877,ordinary,0,
+DM00878,honest: family,0,FAMILY14
+DM00879,honest: family,0,FAMILY40
+DM00880,fraud: shared bank account,1,BANK1
+DM00881,ordinary,0,
+DM00882,fraud: shared bank account,1,BANK3
+DM00883,ordinary,0,
+DM00884,ordinary,0,
+DM00885,ordinary,0,
+DM00886,honest: staff witness,0,STAFF
+DM00887,fraud: shared bank account,1,BANK2
+DM00888,honest: staff witness,0,STAFF
+DM00889,honest: family,0,FAMILY07
+DM00890,ordinary,0,
+DM00891,ordinary,0,
+DM00892,ordinary,0,
+DM00893,ordinary,0,
+DM00894,ordinary,0,
+DM00895,ordinary,0,
+DM00896,ordinary,0,
+DM00897,honest: family,0,FAMILY31
+DM00898,ordinary,0,
+DM00899,honest: regular patient,0,DIALYSIS5
+DM00900,honest: family,0,FAMILY40
+DM00901,honest: family,0,FAMILY29
+DM00902,honest: costly treatment,0,
+DM00903,ordinary,0,
+DM00904,ordinary,0,
+DM00905,ordinary,0,
+DM00906,honest: family,0,FAMILY17
+DM00907,ordinary,0,
+DM00908,honest: regular patient,0,DIALYSIS3
+DM00909,fraud: shared phone and agent,1,PHONE2
+DM00910,ordinary,0,
+DM00911,ordinary,0,
+DM00912,ordinary,0,
+DM00913,honest: early accident,0,
+DM00914,ordinary,0,
+DM00915,ordinary,0,
+DM00916,ordinary,0,
+DM00917,ordinary,0,
+DM00918,ordinary,0,
+DM00919,fraud: shared bank account,1,BANK3
+DM00920,ordinary,0,
+DM00921,ordinary,0,
+DM00922,ordinary,0,
+DM00923,ordinary,0,
+DM00924,ordinary,0,
+DM00925,fraud: two hospitals at once,1,DOUBLE5
+DM00926,honest: real half of a double stay,0,DOUBLE5
+DM00927,ordinary,0,
+DM00928,honest: family,0,FAMILY43
+DM00929,honest: regular patient,0,DIALYSIS6
+DM00930,ordinary,0,
+DM00931,honest: family,0,FAMILY23
+DM00932,fraud: early claims by one agent,1,EARLY1
+DM00933,ordinary,0,
+DM00934,honest: regular patient,0,DIALYSIS2
+DM00935,ordinary,0,
+DM00936,ordinary,0,
+DM00937,ordinary,0,
+DM00938,ordinary,0,
+DM00939,ordinary,0,
+DM00940,ordinary,0,
+DM00941,ordinary,0,
+DM00942,ordinary,0,
+DM00943,ordinary,0,
+DM00944,ordinary,0,
+DM00945,honest: family,0,FAMILY34
+DM00946,ordinary,0,
+DM00947,honest: family,0,FAMILY39
+DM00948,ordinary,0,
+DM00949,ordinary,0,
+DM00950,honest: regular patient,0,DIALYSIS1
+DM00951,honest: regular patient,0,DIALYSIS4
+DM00952,honest: staff witness,0,STAFF
+DM00953,ordinary,0,
+DM00954,ordinary,0,
+DM00955,ordinary,0,
+DM00956,ordinary,0,
+DM00957,ordinary,0,
+DM00958,ordinary,0,
+DM00959,ordinary,0,
+DM00960,ordinary,0,
+DM00961,ordinary,0,
+DM00962,ordinary,0,
+DM00963,ordinary,0,
+DM00964,honest: early accident,0,
+DM00965,ordinary,0,
+DM00966,ordinary,0,
+DM00967,ordinary,0,
+DM00968,honest: original of a copied bill,0,COPY1
+DM00969,fraud: duplicate bill,1,COPY1
+DM00970,ordinary,0,
+DM00971,ordinary,0,
+DM00972,ordinary,0,
+DM00973,ordinary,0,
+DM00974,ordinary,0,
+DM00975,ordinary,0,
+DM00976,ordinary,0,
+DM00977,fraud: hidden chain,1,CHAIN2
+DM00978,ordinary,0,
+DM00979,ordinary,0,
+DM00980,fraud: shared bank account,1,BANK3
+DM00981,ordinary,0,
+DM00982,ordinary,0,
+DM00983,ordinary,0,
+DM00984,ordinary,0,
+DM00985,ordinary,0,
+DM00986,honest: family,0,FAMILY21
+DM00987,ordinary,0,
+DM00988,ordinary,0,
+DM00989,honest: staff witness,0,STAFF
+DM00990,ordinary,0,
+DM00991,ordinary,0,
+DM00992,ordinary,0,
+DM00993,ordinary,0,
+DM00994,fraud: shared phone and agent,1,PHONE1
+DM00995,ordinary,0,
+DM00996,fraud: shared bank account,1,BANK2
+DM00997,ordinary,0,
+DM00998,ordinary,0,
+DM00999,honest: regular patient,0,DIALYSIS6
+DM01000,ordinary,0,
+DM01001,ordinary,0,
+DM01002,honest: family,0,FAMILY02
+DM01003,ordinary,0,
+DM01004,ordinary,0,
+DM01005,ordinary,0,
+DM01006,ordinary,0,
+DM01007,ordinary,0,
+DM01008,honest: family,0,FAMILY12
+DM01009,ordinary,0,
+DM01010,ordinary,0,
+DM01011,ordinary,0,
+DM01012,ordinary,0,
+DM01013,ordinary,0,
+DM01014,ordinary,0,
+DM01015,ordinary,0,
+DM01016,ordinary,0,
+DM01017,ordinary,0,
+DM01018,ordinary,0,
+DM01019,fraud: hidden chain,1,CHAIN2
+DM01020,ordinary,0,
+DM01021,ordinary,0,
+DM01022,ordinary,0,
+DM01023,ordinary,0,
+DM01024,ordinary,0,
+DM01025,ordinary,0,
+DM01026,ordinary,0,
+DM01027,ordinary,0,
+DM01028,ordinary,0,
+DM01029,honest: family,0,FAMILY43
+DM01030,fraud: duplicate bill,1,COPY3
+DM01031,fraud: doctor and witness pair,1,PAIR2
+DM01032,honest: staff witness,0,STAFF
+DM01033,ordinary,0,
+DM01034,honest: original of a copied bill,0,COPY3
+DM01035,ordinary,0,
+DM01036,ordinary,0,
+DM01037,honest: family,0,FAMILY14
+DM01038,honest: staff witness,0,STAFF
+DM01039,ordinary,0,
+DM01040,ordinary,0,
+DM01041,ordinary,0,
+DM01042,ordinary,0,
+DM01043,ordinary,0,
+DM01044,honest: family,0,FAMILY23
+DM01045,ordinary,0,
+DM01046,fraud: inflated bill,1,
+DM01047,honest: family,0,FAMILY38
+DM01048,ordinary,0,
+DM01049,ordinary,0,
+DM01050,ordinary,0,
+DM01051,honest: staff witness,0,STAFF
+DM01052,ordinary,0,
+DM01053,ordinary,0,
+DM01054,ordinary,0,
+DM01055,ordinary,0,
+DM01056,ordinary,0,
+DM01057,ordinary,0,
+DM01058,ordinary,0,
+DM01059,ordinary,0,
+DM01060,fraud: treatment does not fit,1,
+DM01061,ordinary,0,
+DM01062,ordinary,0,
+DM01063,ordinary,0,
+DM01064,ordinary,0,
+DM01065,ordinary,0,
+DM01066,ordinary,0,
+DM01067,ordinary,0,
+DM01068,fraud: inflated bill,1,
+DM01069,ordinary,0,
+DM01070,ordinary,0,
+DM01071,honest: family,0,FAMILY16
+DM01072,ordinary,0,
+DM01073,honest: family,0,FAMILY27
+DM01074,ordinary,0,
+DM01075,ordinary,0,
+DM01076,ordinary,0,
+DM01077,ordinary,0,
+DM01078,ordinary,0,
+DM01079,honest: family,0,FAMILY01
+DM01080,honest: costly treatment,0,
+DM01081,ordinary,0,
+DM01082,ordinary,0,
+DM01083,ordinary,0,
+DM01084,honest: family,0,FAMILY45
+DM01085,fraud: shared phone and agent,1,PHONE2
+DM01086,fraud: shared bank account,1,BANK3
+DM01087,fraud: shared phone and agent,1,PHONE1
+DM01088,honest: family,0,FAMILY36
+DM01089,ordinary,0,
+DM01090,ordinary,0,
+DM01091,ordinary,0,
+DM01092,ordinary,0,
+DM01093,fraud: treatment does not fit,1,
+DM01094,ordinary,0,
+DM01095,ordinary,0,
+DM01096,honest: family,0,FAMILY11
+DM01097,ordinary,0,
+DM01098,ordinary,0,
+DM01099,ordinary,0,
+DM01100,ordinary,0,
+DM01101,ordinary,0,
+DM01102,ordinary,0,
+DM01103,ordinary,0,
+DM01104,honest: staff witness,0,STAFF
+DM01105,ordinary,0,
+DM01106,ordinary,0,
+DM01107,ordinary,0,
+DM01108,ordinary,0,
+DM01109,honest: family,0,FAMILY25
+DM01110,ordinary,0,
+DM01111,ordinary,0,
+DM01112,ordinary,0,
+DM01113,ordinary,0,
+DM01114,honest: family,0,FAMILY44
+DM01115,ordinary,0,
+DM01116,honest: family,0,FAMILY17
+DM01117,ordinary,0,
+DM01118,honest: family,0,FAMILY15
+DM01119,ordinary,0,
+DM01120,ordinary,0,
+DM01121,honest: family,0,FAMILY22
+DM01122,ordinary,0,
+DM01123,ordinary,0,
+DM01124,honest: costly treatment,0,
+DM01125,ordinary,0,
+DM01126,ordinary,0,
+DM01127,ordinary,0,
+DM01128,ordinary,0,
+DM01129,ordinary,0,
+DM01130,ordinary,0,
+DM01131,honest: family,0,FAMILY27
+DM01132,ordinary,0,
+DM01133,ordinary,0,
+DM01134,ordinary,0,
+DM01135,ordinary,0,
+DM01136,fraud: doctor and witness pair,1,PAIR1
+DM01137,fraud: doctor and witness pair,1,PAIR2
+DM01138,ordinary,0,
+DM01139,ordinary,0,
+DM01140,ordinary,0,
+DM01141,honest: family,0,FAMILY11
+DM01142,ordinary,0,
+DM01143,ordinary,0,
