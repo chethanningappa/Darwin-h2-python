@@ -1,0 +1,4 @@
+claim_id,claimant_id,provider_id,doctor_id,witness_id,amount,claim_date
+NEW001,C_NEW1,P_RING,D_RING,W_RING,45000,2026-01-10
+NEW002,C_NEW2,P_NEW,D_NEW,W_NEW,7000,2026-01-12
+NEW003,C_NEW3,P_RING,D_NEW,W_NEW,18000,2026-01-15
